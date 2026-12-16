@@ -1,0 +1,11 @@
+"flaeche_id";"deutscher_artname";"wissenschaftlicher_artname";"n";"n_geschaedigt";"anteil_geschaedigt";"alter_median_jahre";"hoehe_mittel_m";"whd_mittel_cm"
+"F1";"Europäische Lärche";"Larix decidua";68;0;0;7;3,46176470588235;4,88970588235294
+"F1";"Stiel-Eiche";"Quercus robur";23;1;0,0434782608695652;6;1,96521739130435;2,78260869565217
+"F1";"Rotbuche";"Fagus sylvatica";9;0;0;5;1,27777777777778;1,11111111111111
+"F2";"Stiel-Eiche";"Quercus robur";97;0;0;10;1,78659793814433;2,37113402061856
+"F2";"Rotbuche";"Fagus sylvatica";2;0;0;10;2,5;3,25
+"F2";"Berg-Ahorn";"Acer pseudoplatanus";1;0;0;10;2,5;3
+"F3";"Berg-Ahorn";"Acer pseudoplatanus";48;2;0,0416666666666667;6;1,30833333333333;1,53125
+"F3";"Berg-Ulme";"Ulmus glabra";31;4;0,129032258064516;6;1,31935483870968;1,48387096774194
+"F3";"Vogel-Kirsche";"Prunus avium";20;7;0,35;6;1,1975;1,375
+"F3";"Europäische Lärche";"Larix decidua";1;0;0;6;1,2;1,5

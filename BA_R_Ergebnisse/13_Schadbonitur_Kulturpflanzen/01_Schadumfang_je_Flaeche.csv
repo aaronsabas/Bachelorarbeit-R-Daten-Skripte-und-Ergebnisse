@@ -1,0 +1,4 @@
+"flaeche_id";"n_kulturpflanzen";"n_geschaedigt";"anteil_geschaedigt";"frassstellen_summe";"frassstellen_mittel_alle";"frassstellen_median_alle";"maximale_schadstufe";"ci_unten";"ci_oben"
+"F1";100;1;0,01;2;0,02;0;1;0,000253146032977421;0,0544593853920806
+"F2";100;0;0;0;0;0;0;0;0,0362166926451765
+"F3";100;13;0,13;32;0,32;0;3;0,0710730461854295;0,21204067708745

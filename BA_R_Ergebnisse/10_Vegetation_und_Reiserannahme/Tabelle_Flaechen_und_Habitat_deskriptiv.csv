@@ -1,0 +1,4 @@
+"flaeche_id";"standort";"habitat";"n_reiser";"n_angenommen";"annahmerate";"mittlere_baumschicht_prozent";"mittlere_grasdeckung_prozent";"mittlere_kraeuterdeckung_prozent";"mittleres_totholz_prozent";"mittlerer_anteil_kein_bewuchs_prozent"
+"F1";"Gelliehausen";"Wald-Feld-Grenze";100;43;0,43;9;35;62,5;0,75;1,75
+"F2";"Kerstlingerode";"Wald-Feld-Grenze";100;10;0,1;31,5;62;32,5;3,5;2
+"F3";"Nesselröden";"Waldfläche";100;19;0,19;13,75;67,25;32,25;0;0,5

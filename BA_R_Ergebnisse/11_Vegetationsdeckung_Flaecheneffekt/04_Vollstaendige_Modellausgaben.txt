@@ -1,0 +1,357 @@
+VERGLEICH DER FLAECHENSTRUKTUR: VEGETATION
+==========================================
+
+                      analyse        flaechenstruktur n_reiser AIC_grundmodell AIC_erweitertes_modell p_wert_global
+1 Bodenzusammensetzung global                    Fest      300        303.9564               309.5675     0.9425269
+2         Baumschicht separat                    Fest      300        303.9564               305.0116     0.3310529
+3 Bodenzusammensetzung global Zufaellig_verschachtelt      300        311.8392               317.1848     0.8838725
+4         Baumschicht separat Zufaellig_verschachtelt      300        311.8392               313.4941     0.5569088
+
+EFFEKTE JE 5 PROZENTPUNKTE
+                                                      analyse        flaechenstruktur                                term odds_ratio  ci_unten  ci_oben    p_wert
+1          5 Prozentpunkte Gras statt Kraeuter_und_Straeucher                    Fest                    deckung_gras_5pp  1.0012987 0.9286355 1.079648 0.9730637
+2                          5 Prozentpunkte Gras statt Totholz                    Fest      deckung_gras_5pp - totholz_5pp  1.1398457 0.6759734 1.922041 0.6234192
+3                     5 Prozentpunkte Gras statt Kein_Bewuchs                    Fest deckung_gras_5pp - kein_bewuchs_5pp  1.0521829 0.7202827 1.537020 0.7924938
+4       5 Prozentpunkte Kraeuter_und_Straeucher statt Totholz                    Fest                     0 - totholz_5pp  1.1383673 0.6734919 1.924121 0.6284303
+5  5 Prozentpunkte Kraeuter_und_Straeucher statt Kein_Bewuchs                    Fest                0 - kein_bewuchs_5pp  1.0508182 0.7088242 1.557818 0.8050903
+6                  5 Prozentpunkte Totholz statt Kein_Bewuchs                    Fest      totholz_5pp - kein_bewuchs_5pp  0.9230924 0.4623433 1.843002 0.8205382
+7                            5 Prozentpunkte mehr Baumschicht                    Fest                     baumschicht_5pp  1.0652496 0.9369333 1.211139 0.3344282
+8          5 Prozentpunkte Gras statt Kraeuter_und_Straeucher Zufaellig_verschachtelt                    deckung_gras_5pp  0.9866370 0.9124042 1.066909 0.7360369
+9                          5 Prozentpunkte Gras statt Totholz Zufaellig_verschachtelt      deckung_gras_5pp - totholz_5pp  1.1772641 0.7086296 1.955818 0.5286162
+10                    5 Prozentpunkte Gras statt Kein_Bewuchs Zufaellig_verschachtelt deckung_gras_5pp - kein_bewuchs_5pp  1.0503487 0.7216219 1.528823 0.7975741
+11      5 Prozentpunkte Kraeuter_und_Straeucher statt Totholz Zufaellig_verschachtelt                     0 - totholz_5pp  1.1932089 0.7147919 1.991835 0.4992420
+12 5 Prozentpunkte Kraeuter_und_Straeucher statt Kein_Bewuchs Zufaellig_verschachtelt                0 - kein_bewuchs_5pp  1.0645746 0.7201368 1.573755 0.7536991
+13                 5 Prozentpunkte Totholz statt Kein_Bewuchs Zufaellig_verschachtelt      totholz_5pp - kein_bewuchs_5pp  0.8921946 0.4518545 1.761654 0.7424307
+14                           5 Prozentpunkte mehr Baumschicht Zufaellig_verschachtelt                     baumschicht_5pp  1.0396683 0.9145277 1.181933 0.5521609
+           beta standardfehler      z_wert      p_bh        komponente_hinzu      komponente_ersetzt
+1   0.001297872     0.03843717  0.03376606 0.9730637                    Gras Kraeuter_und_Straeucher
+2   0.130892939     0.26657884  0.49101023 0.9730637                    Gras                 Totholz
+3   0.050866973     0.19335639  0.26307366 0.9730637                    Gras            Kein_Bewuchs
+4   0.129595067     0.26779307  0.48393735 0.9730637 Kraeuter_und_Straeucher                 Totholz
+5   0.049569102     0.20087592  0.24676478 0.9730637 Kraeuter_und_Straeucher            Kein_Bewuchs
+6  -0.080025966     0.35276613 -0.22685275 0.9730637                 Totholz            Kein_Bewuchs
+7   0.063209125     0.06548588  0.96523287        NA                    <NA>                    <NA>
+8  -0.013453126     0.03990769 -0.33710609 0.7975741                    Gras Kraeuter_und_Straeucher
+9   0.163193147     0.25898749  0.63011980 0.7975741                    Gras                 Totholz
+10  0.049122185     0.19151847  0.25648798 0.7975741                    Gras            Kein_Bewuchs
+11  0.176646273     0.26143371  0.67568284 0.7975741 Kraeuter_und_Straeucher                 Totholz
+12  0.062575311     0.19943333  0.31376556 0.7975741 Kraeuter_und_Straeucher            Kein_Bewuchs
+13 -0.114070962     0.34710410 -0.32863617 0.7975741                 Totholz            Kein_Bewuchs
+14  0.038901755     0.06543332  0.59452517        NA                    <NA>                    <NA>
+                                                              interpretation                 richtung    status
+1          5 Prozentpunkte Kraeuter_und_Straeucher werden durch Gras ersetzt     höhere Annahmechance berechnet
+2                          5 Prozentpunkte Totholz werden durch Gras ersetzt     höhere Annahmechance berechnet
+3                     5 Prozentpunkte Kein_Bewuchs werden durch Gras ersetzt     höhere Annahmechance berechnet
+4       5 Prozentpunkte Totholz werden durch Kraeuter_und_Straeucher ersetzt     höhere Annahmechance berechnet
+5  5 Prozentpunkte Kein_Bewuchs werden durch Kraeuter_und_Straeucher ersetzt     höhere Annahmechance berechnet
+6                  5 Prozentpunkte Kein_Bewuchs werden durch Totholz ersetzt niedrigere Annahmechance berechnet
+7                            5 Prozentpunkte zusaetzliche Baumschichtdeckung                     <NA> berechnet
+8          5 Prozentpunkte Kraeuter_und_Straeucher werden durch Gras ersetzt niedrigere Annahmechance berechnet
+9                          5 Prozentpunkte Totholz werden durch Gras ersetzt     höhere Annahmechance berechnet
+10                    5 Prozentpunkte Kein_Bewuchs werden durch Gras ersetzt     höhere Annahmechance berechnet
+11      5 Prozentpunkte Totholz werden durch Kraeuter_und_Straeucher ersetzt     höhere Annahmechance berechnet
+12 5 Prozentpunkte Kein_Bewuchs werden durch Kraeuter_und_Straeucher ersetzt     höhere Annahmechance berechnet
+13                 5 Prozentpunkte Kein_Bewuchs werden durch Totholz ersetzt niedrigere Annahmechance berechnet
+14                           5 Prozentpunkte zusaetzliche Baumschichtdeckung                     <NA> berechnet
+
+ALLE SECHS AUSTAUSCHVERGLEICHE JE FLAECHENVARIANTE
+          komponente_hinzu      komponente_ersetzt                                                            interpretation         beta standardfehler
+1                     Gras Kraeuter_und_Straeucher         5 Prozentpunkte Kraeuter_und_Straeucher werden durch Gras ersetzt  0.001297872     0.03843717
+2                     Gras                 Totholz                         5 Prozentpunkte Totholz werden durch Gras ersetzt  0.130892939     0.26657884
+3                     Gras            Kein_Bewuchs                    5 Prozentpunkte Kein_Bewuchs werden durch Gras ersetzt  0.050866973     0.19335639
+4  Kraeuter_und_Straeucher                 Totholz      5 Prozentpunkte Totholz werden durch Kraeuter_und_Straeucher ersetzt  0.129595067     0.26779307
+5  Kraeuter_und_Straeucher            Kein_Bewuchs 5 Prozentpunkte Kein_Bewuchs werden durch Kraeuter_und_Straeucher ersetzt  0.049569102     0.20087592
+6                  Totholz            Kein_Bewuchs                 5 Prozentpunkte Kein_Bewuchs werden durch Totholz ersetzt -0.080025966     0.35276613
+7                     Gras Kraeuter_und_Straeucher         5 Prozentpunkte Kraeuter_und_Straeucher werden durch Gras ersetzt -0.013453126     0.03990769
+8                     Gras                 Totholz                         5 Prozentpunkte Totholz werden durch Gras ersetzt  0.163193147     0.25898749
+9                     Gras            Kein_Bewuchs                    5 Prozentpunkte Kein_Bewuchs werden durch Gras ersetzt  0.049122185     0.19151847
+10 Kraeuter_und_Straeucher                 Totholz      5 Prozentpunkte Totholz werden durch Kraeuter_und_Straeucher ersetzt  0.176646273     0.26143371
+11 Kraeuter_und_Straeucher            Kein_Bewuchs 5 Prozentpunkte Kein_Bewuchs werden durch Kraeuter_und_Straeucher ersetzt  0.062575311     0.19943333
+12                 Totholz            Kein_Bewuchs                 5 Prozentpunkte Kein_Bewuchs werden durch Totholz ersetzt -0.114070962     0.34710410
+        z_wert    p_wert odds_ratio  ci_unten  ci_oben      p_bh                 richtung        flaechenstruktur                                term    status
+1   0.03376606 0.9730637  1.0012987 0.9286355 1.079648 0.9730637     höhere Annahmechance                    Fest                    deckung_gras_5pp berechnet
+2   0.49101023 0.6234192  1.1398457 0.6759734 1.922041 0.9730637     höhere Annahmechance                    Fest      deckung_gras_5pp - totholz_5pp berechnet
+3   0.26307366 0.7924938  1.0521829 0.7202827 1.537020 0.9730637     höhere Annahmechance                    Fest deckung_gras_5pp - kein_bewuchs_5pp berechnet
+4   0.48393735 0.6284303  1.1383673 0.6734919 1.924121 0.9730637     höhere Annahmechance                    Fest                     0 - totholz_5pp berechnet
+5   0.24676478 0.8050903  1.0508182 0.7088242 1.557818 0.9730637     höhere Annahmechance                    Fest                0 - kein_bewuchs_5pp berechnet
+6  -0.22685275 0.8205382  0.9230924 0.4623433 1.843002 0.9730637 niedrigere Annahmechance                    Fest      totholz_5pp - kein_bewuchs_5pp berechnet
+7  -0.33710609 0.7360369  0.9866370 0.9124042 1.066909 0.7975741 niedrigere Annahmechance Zufaellig_verschachtelt                    deckung_gras_5pp berechnet
+8   0.63011980 0.5286162  1.1772641 0.7086296 1.955818 0.7975741     höhere Annahmechance Zufaellig_verschachtelt      deckung_gras_5pp - totholz_5pp berechnet
+9   0.25648798 0.7975741  1.0503487 0.7216219 1.528823 0.7975741     höhere Annahmechance Zufaellig_verschachtelt deckung_gras_5pp - kein_bewuchs_5pp berechnet
+10  0.67568284 0.4992420  1.1932089 0.7147919 1.991835 0.7975741     höhere Annahmechance Zufaellig_verschachtelt                     0 - totholz_5pp berechnet
+11  0.31376556 0.7536991  1.0645746 0.7201368 1.573755 0.7975741     höhere Annahmechance Zufaellig_verschachtelt                0 - kein_bewuchs_5pp berechnet
+12 -0.32863617 0.7424307  0.8921946 0.4518545 1.761654 0.7975741 niedrigere Annahmechance Zufaellig_verschachtelt      totholz_5pp - kein_bewuchs_5pp berechnet
+
+MODELLDIAGNOSTIK
+  modell        flaechenstruktur erfolgreich singulaer sd_flaeche sd_strauss konvergenzmeldung warnungen
+1  grund                    Fest        TRUE     FALSE         NA  0.4434573             keine     keine
+2  boden                    Fest        TRUE     FALSE         NA  0.4424990             keine     keine
+3   baum                    Fest        TRUE     FALSE         NA  0.4351089             keine     keine
+4  grund Zufaellig_verschachtelt        TRUE     FALSE  0.8327352  0.4722228             keine     keine
+5  boden Zufaellig_verschachtelt        TRUE     FALSE  0.7697247  0.4754701             keine     keine
+6   baum Zufaellig_verschachtelt        TRUE     FALSE  0.9049689  0.4594152             keine     keine
+
+
+GRUND - Fest
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_01cm + (1 |      strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    304.0     337.3    -143.0     286.0       291 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4074 -0.5173 -0.3444 -0.1722  4.0380 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1967   0.4435  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                  0.6968     0.9791   0.712 0.476665    
+apfelsorteKasseler Renette  -1.0689     0.5791  -1.846 0.064941 .  
+apfelsorteHolsteiner Cox     0.1325     0.6272   0.211 0.832618    
+apfelsorteEdelborsdorfer    -0.3446     0.5287  -0.652 0.514581    
+apfelsorteElstar             0.5989     0.5284   1.133 0.257020    
+flaeche_idF2                -2.1268     0.4525  -4.700  2.6e-06 ***
+flaeche_idF3                -1.2928     0.3768  -3.431 0.000602 ***
+durchmesser_01cm            -0.1865     0.2448  -0.762 0.446110    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3
+apflsrtKssR  0.186                                                
+apflsrtHlsC  0.486  0.551                                         
+apflsrtEdlb  0.238  0.515  0.621                                  
+apflsrtElst  0.351  0.544  0.695  0.615                           
+flaeche_dF2 -0.335 -0.002 -0.138 -0.056    -0.165                 
+flaeche_dF3 -0.245  0.039 -0.054 -0.007    -0.080     0.399       
+drchmssr_01 -0.928 -0.401 -0.697 -0.466    -0.576     0.219  0.095
+
+
+BODEN - Fest
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_01cm + deckung_gras_5pp +      totholz_5pp + kein_bewuchs_5pp + (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    309.6     354.0    -142.8     285.6       288 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4285 -0.5172 -0.3369 -0.1567  3.8735 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1958   0.4425  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                 0.736873   1.014240   0.727  0.46752    
+apfelsorteKasseler Renette -1.068277   0.578571  -1.846  0.06483 .  
+apfelsorteHolsteiner Cox    0.138368   0.628441   0.220  0.82573    
+apfelsorteEdelborsdorfer   -0.341611   0.529182  -0.646  0.51857    
+apfelsorteElstar            0.602808   0.528790   1.140  0.25430    
+flaeche_idF2               -2.075329   0.518526  -4.002 6.27e-05 ***
+flaeche_idF3               -1.333570   0.446782  -2.985  0.00284 ** 
+durchmesser_01cm           -0.189691   0.245487  -0.773  0.43969    
+deckung_gras_5pp            0.001298   0.038437   0.034  0.97306    
+totholz_5pp                -0.129595   0.267793  -0.484  0.62843    
+kein_bewuchs_5pp           -0.049569   0.200876  -0.247  0.80509    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3 drc_01 dck__5 tthl_5
+apflsrtKssR  0.172                                                                     
+apflsrtHlsC  0.462  0.550                                                              
+apflsrtEdlb  0.224  0.515  0.622                                                       
+apflsrtElst  0.332  0.543  0.695  0.615                                                
+flaeche_dF2 -0.171 -0.010 -0.134 -0.059    -0.154                                      
+flaeche_dF3 -0.090  0.023 -0.068 -0.021    -0.086     0.512                            
+drchmssr_01 -0.884 -0.398 -0.698 -0.467    -0.576     0.211  0.113                     
+dckng_grs_5 -0.239  0.021  0.039  0.027     0.031    -0.440 -0.517 -0.057              
+totholz_5pp -0.064  0.005 -0.004  0.000    -0.005    -0.250  0.021  0.005  0.103       
+kn_bwchs_5p -0.142  0.012  0.002  0.006    -0.003    -0.046 -0.042  0.000  0.288 -0.115
+
+
+BAUM - Fest
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_01cm + baumschicht_5pp +      (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    305.0     342.0    -142.5     285.0       290 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.3329 -0.5221 -0.3337 -0.1596  3.7539 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1893   0.4351  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                 0.53906    0.98994   0.545 0.586071    
+apfelsorteKasseler Renette -1.08446    0.57953  -1.871 0.061306 .  
+apfelsorteHolsteiner Cox    0.11051    0.62768   0.176 0.860245    
+apfelsorteEdelborsdorfer   -0.35956    0.52857  -0.680 0.496345    
+apfelsorteElstar            0.58324    0.52753   1.106 0.268895    
+flaeche_idF2               -2.42041    0.56148  -4.311 1.63e-05 ***
+flaeche_idF3               -1.34917    0.38170  -3.535 0.000408 ***
+durchmesser_01cm           -0.17442    0.24479  -0.713 0.476132    
+baumschicht_5pp             0.06321    0.06549   0.965 0.334428    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3 drc_01
+apflsrtKssR  0.189                                                       
+apflsrtHlsC  0.484  0.551                                                
+apflsrtEdlb  0.236  0.514  0.620                                         
+apflsrtElst  0.345  0.543  0.693  0.613                                  
+flaeche_dF2 -0.180  0.021 -0.096 -0.028    -0.125                        
+flaeche_dF3 -0.214  0.044 -0.050 -0.003    -0.077     0.422              
+drchmssr_01 -0.922 -0.401 -0.697 -0.464    -0.573     0.158  0.089       
+bmschcht_5p -0.146 -0.039 -0.025 -0.029    -0.012    -0.591 -0.180  0.030
+
+
+GRUND - Zufaellig_verschachtelt
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + durchmesser_01cm + (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    311.8     341.5    -147.9     295.8       292 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.3566 -0.5216 -0.3700 -0.1905  3.5944 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2230   0.4722  
+ flaeche_id            (Intercept) 0.6934   0.8327  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.52050    1.03398  -0.503   0.6147  
+apfelsorteKasseler Renette -1.08243    0.57187  -1.893   0.0584 .
+apfelsorteHolsteiner Cox    0.09134    0.61820   0.148   0.8825  
+apfelsorteEdelborsdorfer   -0.36521    0.52044  -0.702   0.4828  
+apfelsorteElstar            0.56520    0.51962   1.088   0.2767  
+durchmesser_01cm           -0.16274    0.24222  -0.672   0.5017  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl
+apflsrtKssR  0.188                                  
+apflsrtHlsC  0.433  0.556                           
+apflsrtEdlb  0.217  0.517  0.622                    
+apflsrtElst  0.297  0.548  0.695  0.615             
+drchmssr_01 -0.829 -0.410 -0.699 -0.468    -0.575   
+
+
+BODEN - Zufaellig_verschachtelt
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + durchmesser_01cm + deckung_gras_5pp +      totholz_5pp + kein_bewuchs_5pp + (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    317.2     357.9    -147.6     295.2       289 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4010 -0.5294 -0.3648 -0.1710  3.5739 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2261   0.4755  
+ flaeche_id            (Intercept) 0.5925   0.7697  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.31858    1.10225  -0.289   0.7726  
+apfelsorteKasseler Renette -1.08681    0.57153  -1.902   0.0572 .
+apfelsorteHolsteiner Cox    0.08741    0.61995   0.141   0.8879  
+apfelsorteEdelborsdorfer   -0.36798    0.52114  -0.706   0.4801  
+apfelsorteElstar            0.56246    0.52036   1.081   0.2797  
+durchmesser_01cm           -0.16042    0.24317  -0.660   0.5094  
+deckung_gras_5pp           -0.01345    0.03991  -0.337   0.7360  
+totholz_5pp                -0.17665    0.26143  -0.676   0.4992  
+kein_bewuchs_5pp           -0.06258    0.19943  -0.314   0.7537  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl drc_01 dck__5 tthl_5
+apflsrtKssR  0.162                                                       
+apflsrtHlsC  0.393  0.555                                                
+apflsrtEdlb  0.192  0.517  0.623                                         
+apflsrtElst  0.270  0.547  0.695  0.616                                  
+drchmssr_01 -0.758 -0.408 -0.700 -0.469    -0.575                        
+dckng_grs_5 -0.371  0.032  0.043  0.034     0.031    -0.060              
+totholz_5pp -0.108  0.008 -0.004  0.001    -0.008     0.007  0.137       
+kn_bwchs_5p -0.149  0.012  0.003  0.006    -0.003     0.000  0.294 -0.119
+
+
+BAUM - Zufaellig_verschachtelt
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + durchmesser_01cm + baumschicht_5pp +      (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    313.5     346.8    -147.7     295.5       291 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.3151 -0.5234 -0.3662 -0.1836  3.3795 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2111   0.4594  
+ flaeche_id            (Intercept) 0.8190   0.9050  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.68341    1.08766  -0.628   0.5298  
+apfelsorteKasseler Renette -1.09009    0.57197  -1.906   0.0567 .
+apfelsorteHolsteiner Cox    0.08067    0.61838   0.130   0.8962  
+apfelsorteEdelborsdorfer   -0.37254    0.52032  -0.716   0.4740  
+apfelsorteElstar            0.55769    0.51911   1.074   0.2827  
+durchmesser_01cm           -0.15689    0.24208  -0.648   0.5169  
+baumschicht_5pp             0.03890    0.06543   0.595   0.5522  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl drc_01
+apflsrtKssR  0.184                                         
+apflsrtHlsC  0.416  0.556                                  
+apflsrtEdlb  0.209  0.517  0.621                           
+apflsrtElst  0.283  0.547  0.694  0.614                    
+drchmssr_01 -0.794 -0.409 -0.698 -0.466    -0.573          
+bmschcht_5p -0.248 -0.029 -0.022 -0.024    -0.014     0.029

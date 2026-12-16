@@ -1,0 +1,14 @@
+DESKRIPTIVE AUSWERTUNG DER SCHADBONITUR
+========================================
+
+Kulturpflanzen insgesamt: 300
+Sträuße mit jeweils fünf Kulturpflanzen: 60
+Geschädigte Kulturpflanzen insgesamt: 14 (4.7 %)
+
+Die wichtigsten Dateien sind:
+01_Schadumfang_je_Flaeche.csv
+02_Schadstufen_je_Flaeche.csv
+04_Kulturpflanzenstruktur_je_Flaeche.csv
+05_Kulturpflanzenarten_je_Flaeche.csv
+
+Die beobachteten Flächenunterschiede dürfen nicht automatisch als Ursache-Wirkungs-Beziehung interpretiert werden, weil Fläche, Baumarten, Alter und weitere Habitatmerkmale miteinander verbunden sind.

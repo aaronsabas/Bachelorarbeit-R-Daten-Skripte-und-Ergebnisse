@@ -1,0 +1,19 @@
+Datenlogger und erstmals angenommene Reiser
+
+01_Intervalle_bis_Tag45.csv enthält 63 Fläche-Kontrollintervalle ab 15.05. bis 29.06.2026 und 72 Erstannahmen.
+01_Intervalle_alle_Kontrollen.csv enthält 67 Intervalle und 81 Erstannahmen. Fläche 2 endet weiter am 29.06.
+Die drei ersten Intervalle (15.05. bis 16.05.) haben jeweils 100 Reiser im Risiko und 0 neue Annahmen. Ausgangszustand bei Ausbringung ist Fraßstufe 0.
+02_Erstannahmen_je_Reiser.csv enthält für jeden jemals angenommenen Reiser den ersten positiven Kontrolltermin.
+Die Wettervariablen sind Mittelwerte während des vorherigen Kontrollintervalls. Die Uhrzeiten der Kontrolle und der genaue Fraßbeginn sind unbekannt.
+Tägliche Wetterwerte am Tag der aktuellen Kontrolle werden NICHT verwendet.
+Die Rate in den Abbildungen berücksichtigt die Zahl noch nicht angenommener Reiser und die Länge des Kontrollabstands.
+Die Quasibinomial-Modelle schätzen explorative zeitliche Assoziationen, getrennt für Temperatur und Luftfeuchte.
+Sie kontrollieren für Fläche und einen flexiblen allgemeinen Zeitverlauf. Sie trennen andere zeitlich wechselnde Einflussfaktoren nicht sicher vom Wetter.
+Ein Logger pro Fläche ist für diese zeitliche Frage brauchbar. Die eigenständigen Wetterverläufe und Kontrollintervalle sind die wesentliche Variation.
+Wiederholte Reiser innerhalb eines Kontrollintervalls und 15-Minuten-Messungen sind KEINE unabhängigen Wetter-Replikate.
+Serielle Abhängigkeit und der nur ungefähr bekannte Entstehungszeitpunkt können die Unsicherheit größer machen als die angegebenen Modellintervalle.
+Die letzten beiden Sätze sind wichtig für die Ergebnisdarstellung. p-Werte nicht als Beweis für einen Wettereffekt darstellen.
+Hohe Logger-Maxima über 42 °C können von der Aufstellung/Bestrahlung beeinflusst sein. Sensorhöhe und Abschirmung vor Interpretation von Extremwerten prüfen.
+
+Ausführung: In RStudio das Skript öffnen und Source anklicken. Einmal die aktualisierte Excel-Masterdatei wählen.
+Der Ergebnisordner entsteht neben der gewählten Masterdatei und verändert die anderen R-Ergebnisordner nicht.

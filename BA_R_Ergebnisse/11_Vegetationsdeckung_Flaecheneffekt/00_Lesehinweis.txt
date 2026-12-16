@@ -1,0 +1,64 @@
+VERGLEICH FESTE GEGEN ZUFAELLIGE FLAECHE: VEGETATION
+=====================================================
+
+Die vier Bodenkategorien ergeben 100 Prozent.
+Kraeuter/Straeucher ist deshalb die ausgelassene Referenzkomponente.
+Der Graseffekt bedeutet: 5 Prozentpunkte mehr Gras und gleichzeitig
+5 Prozentpunkte weniger Kraeuter/Straeucher, Totholz und kein Bewuchs
+bleiben dabei konstant. Die Baumschicht wird separat modelliert.
+
+VOLLSTAENDIGE AUSTAUSCHVERGLEICHE DER BODENSCHICHT
+05_Bodenschicht_Austausch_5pp.csv enthaelt sechs Vergleiche je
+Flaechenvariante, also insgesamt zwoelf Zeilen. Reihenfolge und
+Austauschrichtung entsprechen der Vegetations-Hauptanalyse:
+  Gras statt Kraeuter_und_Straeucher
+  Gras statt Totholz
+  Gras statt Kein_Bewuchs
+  Kraeuter_und_Straeucher statt Totholz
+  Kraeuter_und_Straeucher statt Kein_Bewuchs
+  Totholz statt Kein_Bewuchs
+Die uebrigen beiden Bodenschichtanteile bleiben jeweils konstant.
+
+p_wert bezeichnet den unangepassten zweiseitigen Wald-z-p-Wert.
+p_bh ist nach Benjamini und Hochberg angepasst, getrennt innerhalb
+der sechs Austauschvergleiche jeder Flaechenvariante.
+Die 95%-Konfidenzintervalle sind wie in der Hauptanalyse einzelne
+Wald-Intervalle ohne Anpassung fuer multiples Testen.
+Eine Umkehrung der Austauschrichtung ergibt das reziproke Odds Ratio
+und denselben unangepassten zweiseitigen p-Wert.
+Die Spalte term ist eine Textbeschriftung und keine Excel-Formel.
+Inverse Referenzkontraste werden deshalb als '0 - totholz_5pp' bzw.
+'0 - kein_bewuchs_5pp' ausgegeben. Die fuehrende Null verhindert
+#NAME?-Anzeigen beim direkten Oeffnen in Excel. Die Berechnungen
+der Odds Ratios, Konfidenzintervalle und p-Werte bleiben unveraendert.
+
+03_Effekte_je_5_Prozentpunkte.csv enthaelt ebenfalls alle sechs
+Austausche je Variante und zusaetzlich den separaten Baumschichteffekt.
+Bei erfolgreicher Berechnung aller Modelle sind dies 14 Zeilen.
+Fuer den separaten Baumschichteffekt bleibt p_bh absichtlich NA.
+Er gehoert nicht zur Testfamilie der sechs Bodenschichtvergleiche.
+Die Baumschichtzeilen werden im Gesamtmodellvergleich nur ausgegeben,
+wenn Grund- und Baumschichtmodell geschaetzt werden konnten.
+
+Die globalen Likelihood-Ratio-Tests vergleichen innerhalb jeder
+Flaechenvariante das Grundmodell mit dem erweiterten Modell.
+Die feste und die zufaellige Flaechenvariante werden anhand ihrer
+Ergebnisse gegenuebergestellt, nicht direkt per Likelihood-Ratio-Test.
+
+Modellstruktur, Eingabedaten und Ausgabeordner wurden beibehalten.
+Vorhandene gleichnamige Ergebnisdateien werden beim erneuten Lauf
+ueberschrieben. Der Ergebnisordner der Vegetations-Hauptanalyse
+wird durch dieses Skript nicht veraendert.
+
+status = berechnet bedeutet nur, dass der Kontrast numerisch berechnet
+werden konnte. Fuer die Belastbarkeit sind zusaetzlich die Warnungen
+und die Modell-Diagnostik in 02_Modell_Diagnostik.csv zu beachten.
+
+Eintraege einzelner Arten unter 5 Prozent werden in dieser Analyse nicht
+numerisch eingesetzt. Dieses Skript untersucht die bereits dokumentierten
+Oberkategorien der Vegetation. Die Einzelart- und Hoehenmodelle werden wegen
+der duennen Datenbasis und frueherer Singularitaet nicht erneut inferenziell
+modelliert.
+
+Bei nur drei Flaechen kann die Flaechenvarianz instabil oder nahe null sein.
+Die Strauss-IDs wurden als flaechenuebergreifend eindeutig geprueft.

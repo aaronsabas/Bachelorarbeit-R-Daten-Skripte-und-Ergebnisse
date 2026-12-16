@@ -1,0 +1,5 @@
+"analyse";"flaechenstruktur";"n_reiser";"AIC_grundmodell";"AIC_erweitertes_modell";"p_wert_global"
+"Bodenzusammensetzung global";"Fest";300;303,956351456328;309,567456702864;0,942526903456006
+"Baumschicht separat";"Fest";300;303,956351456328;305,011576552774;0,331052876437661
+"Bodenzusammensetzung global";"Zufaellig_verschachtelt";300;311,839226842118;317,184823103221;0,883872537575738
+"Baumschicht separat";"Zufaellig_verschachtelt";300;311,839226842118;313,494142057459;0,556908789753058

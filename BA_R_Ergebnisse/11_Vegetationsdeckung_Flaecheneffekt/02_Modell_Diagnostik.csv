@@ -1,0 +1,7 @@
+"modell";"flaechenstruktur";"erfolgreich";"singulaer";"sd_flaeche";"sd_strauss";"konvergenzmeldung";"warnungen"
+"grund";"Fest";TRUE;FALSE;NA;0,443457328036047;"keine";"keine"
+"boden";"Fest";TRUE;FALSE;NA;0,442499042949171;"keine";"keine"
+"baum";"Fest";TRUE;FALSE;NA;0,435108865347146;"keine";"keine"
+"grund";"Zufaellig_verschachtelt";TRUE;FALSE;0,832735150353132;0,472222786679677;"keine";"keine"
+"boden";"Zufaellig_verschachtelt";TRUE;FALSE;0,769724668333573;0,475470088716591;"keine";"keine"
+"baum";"Zufaellig_verschachtelt";TRUE;FALSE;0,904968882531006;0,459415181810812;"keine";"keine"

@@ -1,0 +1,40 @@
+EXPLORATIVE AUSWERTUNG. Keine kausale Aussage und kein bestätigender p-Wert.
+Einheit: Fläche × Kontrollintervall; Erstannahme = erste Fraßstufe > 0.
+Wetter: Mittel vollständiger Tage vom vorherigen Kontrolldatum bis zum Tag vor der aktuellen Kontrolle.
+Faktor temperatur_mittel_c je 5 Einheiten.
+Intervalle: 63  Erstannahmen: 72
+Konvergiert: TRUE  Geschätzter Dispersionsfaktor: 1.94
+Relativer Hazard-Näherungswert: 5.69
+Näherungs-95%-Intervall: 1.46 bis 22.2
+Explorativer p-Wert: 0.0133
+AIC ist für ein Quasibinomial-Modell nicht definiert.
+Keine Anpassungswarnungen.
+
+Vollständige Modellzusammenfassung:
+
+Call:
+stats::glm(formula = cbind(erstmals_angenommen, nicht_neu) ~ 
+    flaeche_id + splines::ns(tag_seit_ausbringung, df = 3) + 
+        wetter_einheit + offset(log(tage_intervall)), family = stats::quasibinomial(link = "cloglog"), 
+    data = d)
+
+Coefficients:
+                                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                                 -9.5158     1.7837  -5.335 1.78e-06 ***
+flaeche_idF2                                -1.6805     0.4898  -3.431  0.00114 ** 
+flaeche_idF3                                -1.0350     0.3875  -2.671  0.00988 ** 
+splines::ns(tag_seit_ausbringung, df = 3)1   3.6849     1.1707   3.148  0.00264 ** 
+splines::ns(tag_seit_ausbringung, df = 3)2  -4.6568     4.7916  -0.972  0.33530    
+splines::ns(tag_seit_ausbringung, df = 3)3  -2.7080     1.7682  -1.532  0.13127    
+wetter_einheit                               1.7396     0.6800   2.558  0.01326 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for quasibinomial family taken to be 1.942496)
+
+    Null deviance: 140.978  on 62  degrees of freedom
+Residual deviance:  80.527  on 56  degrees of freedom
+AIC: NA
+
+Number of Fisher Scoring iterations: 6
+

@@ -1,0 +1,33 @@
+VEGETATION, FELDRAND UND ANNAHME BIS TAG 45
+============================================
+
+Analysiert wurden 300 Reiser in 60 Sträußen. Alle 11 imputierten Analyse-Durchmesser wurden wie vereinbart verwendet.
+
+1. Bodenzusammensetzung als Ganzes
+Globaler Likelihood-Ratio-Test: p = 0,9425.
+Mit diesen Daten wurde kein statistisch signifikanter globaler Zusammenhang der Bodenzusammensetzung mit der Annahme nachgewiesen.
+
+2. Gerichtete Hypothese: mehr Gras anstelle von Kräutern/Sträuchern
+Odds Ratio je Austausch von 5 Prozentpunkten = 1,00; 95-%-KI 0,93 bis 1,08; unbereinigtes p = 0,9731; BH-korrigiertes p = 0,9731.
+Die gerichtete Hypothese wird durch diesen Vergleich nicht statistisch bestätigt.
+
+3. Baumschicht
+Odds Ratio je 5 Prozentpunkte = 1,07; p = 0,3311.
+
+4. Feldrand gegenüber Waldfläche
+Dieser Vergleich wird nur deskriptiv dargestellt. F1 und F2 sind Wald-Feld-Grenzen, F3 ist die einzige Waldfläche. Mit nur zwei gegen eine Fläche wäre ein Reiser-basierter Signifikanztest Pseudoreplikation und könnte den Habitattyp nicht vom Effekt der konkreten Fläche trennen.
+F1 (Wald-Feld-Grenze): 43 von 100 Reisern = 43,0 %.
+F2 (Wald-Feld-Grenze): 10 von 100 Reisern = 10,0 %.
+F3 (Waldfläche): 19 von 100 Reisern = 19,0 %.
+
+5. Arten und Höhen (explorativ)
+10 ausreichend häufige Arten wurden auf Präsenz geprüft; 0 blieben nach BH-Korrektur signifikant.
+10 Arten wurden auf exakte Deckung geprüft; 0 blieben nach BH-Korrektur signifikant.
+9 Arten wurden auf Höhe geprüft; 0 blieben nach BH-Korrektur signifikant.
+Arten der Klasse unter_5 wurden in Präsenzanalysen als vorhanden berücksichtigt. Für sie wurde kein künstlicher Prozentwert angenommen.
+
+6. Unbedingt bei der Interpretation beachten
+Die dokumentierte Vegetation wird für alle drei Flächen als repräsentativ für die Bedingungen während des Versuchs behandelt. Auf F2 orientierte sich die Aufnahme gezielt an der verbliebenen, nicht gemähten Vegetation.
+Da die Vegetation nicht vor Versuchsbeginn experimentell festgelegt wurde, sind die Ergebnisse dennoch als Zusammenhänge und nicht als sicherer kausaler Einfluss der Vegetation zu formulieren.
+Totholz und kein Bewuchs waren jeweils nur in wenigen Sträußen größer als 0 %. Deren Effekte können deshalb sehr ungenau sein und müssen anhand der Konfidenzintervalle und Modelldiagnostik beurteilt werden.
+Ein p-Wert über 0,05 beweist nicht, dass kein Zusammenhang existiert; er bedeutet nur, dass mit diesen Daten kein hinreichend eindeutiger statistischer Nachweis erbracht wurde.
