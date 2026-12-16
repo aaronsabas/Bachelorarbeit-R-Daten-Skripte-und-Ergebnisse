@@ -1,0 +1,5 @@
+"analyse";"flaechenstruktur";"erfolgreich";"konvergenzcode";"hesse_matrix_positiv";"sd_flaeche";"sd_strauss";"zufallsvarianz_nahe_null";"warnungen_oder_fehler"
+"Alle 300 Reiser (Negativ-Binomial)";"Fest";TRUE;0;TRUE;NA;NA;FALSE;"keine"
+"Alle 300 Reiser (Negativ-Binomial)";"Zufaellig_verschachtelt";TRUE;0;TRUE;NA;NA;FALSE;"keine"
+"Nur angenommene Reiser (nullgestutztes Poisson)";"Fest";TRUE;0;TRUE;NA;NA;FALSE;"keine"
+"Nur angenommene Reiser (nullgestutztes Poisson)";"Zufaellig_verschachtelt";TRUE;0;TRUE;NA;NA;FALSE;"keine"

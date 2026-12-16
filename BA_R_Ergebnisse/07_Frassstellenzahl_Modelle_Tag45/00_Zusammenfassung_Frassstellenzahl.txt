@@ -1,0 +1,19 @@
+ERGÄNZUNGSANALYSE: FRAßSTELLENZAHL AN TAG 45
+================================================
+
+Analysierte Reiser insgesamt: 300
+Reiser ohne Fraßstelle: 228 (76 %)
+Gewählte Modellfamilie für alle Reiser: Negativ-Binomial
+AIC-Differenz Poisson minus Negativ-Binomial: 18.805
+Modellwahl: niedrigster AIC unter den konvergierten Modellen; das komplexere Negativ-Binomial-Modell muss den AIC um mindestens 2 Punkte verbessern.
+Globaler p-Wert für Apfelsorte: 0.0127
+
+Interpretation von Teil A:
+Die Analyse aller Reiser verbindet zwei Prozesse: ob ein Reiser überhaupt angenommen wurde und wie viele Fraßstellen danach vorhanden waren.
+
+Interpretation von Teil B:
+Die Analyse nur angenommener Reiser betrachtet die Fraßintensität unter bereits angenommenen Reisern. Wegen der kleineren Stichprobe ist sie ergänzend und vorsichtig zu interpretieren.
+Anzahl angenommener Reiser in Teil B: 72
+Gewählte Modellfamilie in Teil B: Trunkiertes Poisson
+Die modelladjustierten Werte in Teil B sind Mittelwerte der nullgestutzten Verteilung (component = 'cmean') und deshalb >= 1.
+Globaler p-Wert für Apfelsorte in Teil B: 0.05526

@@ -1,0 +1,43 @@
+"flaeche_id";"apfelsorte";"frassstufe_ord";"n";"anteil"
+"F1";"Cox Orange";"Stufe 0";12;0,6
+"F1";"Cox Orange";"Stufe 1";7;0,35
+"F1";"Cox Orange";"Stufe 2";1;0,05
+"F1";"Kasseler Renette";"Stufe 0";14;0,7
+"F1";"Kasseler Renette";"Stufe 1";5;0,25
+"F1";"Kasseler Renette";"Stufe 3";1;0,05
+"F1";"Holsteiner Cox";"Stufe 0";13;0,65
+"F1";"Holsteiner Cox";"Stufe 1";6;0,3
+"F1";"Holsteiner Cox";"Stufe 3";1;0,05
+"F1";"Edelborsdorfer";"Stufe 0";12;0,6
+"F1";"Edelborsdorfer";"Stufe 1";5;0,25
+"F1";"Edelborsdorfer";"Stufe 2";1;0,05
+"F1";"Edelborsdorfer";"Stufe 3";2;0,1
+"F1";"Elstar";"Stufe 0";6;0,3
+"F1";"Elstar";"Stufe 1";8;0,4
+"F1";"Elstar";"Stufe 2";2;0,1
+"F1";"Elstar";"Stufe 3";4;0,2
+"F2";"Cox Orange";"Stufe 0";17;0,85
+"F2";"Cox Orange";"Stufe 1";3;0,15
+"F2";"Kasseler Renette";"Stufe 0";19;0,95
+"F2";"Kasseler Renette";"Stufe 3";1;0,05
+"F2";"Holsteiner Cox";"Stufe 0";18;0,9
+"F2";"Holsteiner Cox";"Stufe 1";2;0,1
+"F2";"Edelborsdorfer";"Stufe 0";18;0,9
+"F2";"Edelborsdorfer";"Stufe 1";1;0,05
+"F2";"Edelborsdorfer";"Stufe 3";1;0,05
+"F2";"Elstar";"Stufe 0";18;0,9
+"F2";"Elstar";"Stufe 1";1;0,05
+"F2";"Elstar";"Stufe 3";1;0,05
+"F3";"Cox Orange";"Stufe 0";14;0,7
+"F3";"Cox Orange";"Stufe 1";3;0,15
+"F3";"Cox Orange";"Stufe 2";2;0,1
+"F3";"Cox Orange";"Stufe 3";1;0,05
+"F3";"Kasseler Renette";"Stufe 0";20;1
+"F3";"Holsteiner Cox";"Stufe 0";14;0,7
+"F3";"Holsteiner Cox";"Stufe 1";5;0,25
+"F3";"Holsteiner Cox";"Stufe 2";1;0,05
+"F3";"Edelborsdorfer";"Stufe 0";18;0,9
+"F3";"Edelborsdorfer";"Stufe 1";2;0,1
+"F3";"Elstar";"Stufe 0";15;0,75
+"F3";"Elstar";"Stufe 1";4;0,2
+"F3";"Elstar";"Stufe 3";1;0,05

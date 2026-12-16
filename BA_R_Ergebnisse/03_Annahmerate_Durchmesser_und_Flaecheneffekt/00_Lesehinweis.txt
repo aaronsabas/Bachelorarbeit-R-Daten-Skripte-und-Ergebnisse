@@ -1,0 +1,16 @@
+VERGLEICH FESTE GEGEN ZUFAELLIGE FLAECHE
+========================================
+
+Die bisherigen Modelle mit fester Flaeche wurden nicht ersetzt.
+Dieses Skript ist eine Sensitivitaetsanalyse entsprechend Holgers Hinweis.
+
+Primaer zu vergleichen sind:
+- globaler p-Wert der Apfelsorte,
+- Odds Ratio und Tukey-p-Wert Elstar gegen Kasseler Renette,
+- Richtung und Groesse der adjustierten Wahrscheinlichkeiten,
+- Konvergenzwarnungen und Singularitaet,
+- geschaetzte Standardabweichung des Flaecheneffekts.
+
+Bei nur drei Flaechen kann das Zufallsmodell singulaer oder instabil sein.
+Ein kleinerer AIC allein entscheidet nicht, welche Struktur fachlich richtig ist.
+Die Strauss-IDs wurden geprueft und sind flaechenuebergreifend eindeutig.

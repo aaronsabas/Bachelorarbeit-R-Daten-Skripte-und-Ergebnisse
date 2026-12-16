@@ -1,0 +1,5 @@
+"analyse";"flaechenstruktur";"erfolgreich";"sd_flaeche";"sd_strauss";"zufallsvarianz_nahe_null";"warnungen_oder_fehler"
+"Ordinales Modell 0-3";"Fest";TRUE;NA;0,517672496699572;FALSE;"keine"
+"Ordinales Modell 0-3";"Zufaellig_verschachtelt";TRUE;0,821290591542353;0,542367784195354;FALSE;"keine"
+"Explorativ: Stufe 2/3 statt 1 unter angenommenen";"Fest";TRUE;NA;1,73090520882452;FALSE;"keine"
+"Explorativ: Stufe 2/3 statt 1 unter angenommenen";"Zufaellig_verschachtelt";TRUE;0;1,67539481539505;TRUE;"keine"

@@ -1,0 +1,5 @@
+"analyse";"flaechenstruktur";"n_reiser";"AIC";"globaler_p_wert_apfelsorte";"effektmass_elstar_kasseler";"schaetzwert_elstar_vs_kasseler";"ci_unten";"ci_oben";"p_tukey_elstar_kasseler"
+"Alle 300 Reiser (Negativ-Binomial)";"Fest";300;465,85834183334;0,0127030537479502;"Verhaeltnis Elstar/Kasseler";4,49866091725845;1,27053677627575;15,9286613550778;0,0103520505572052
+"Alle 300 Reiser (Negativ-Binomial)";"Zufaellig_verschachtelt";300;473,498100381179;0,0128924018650687;"Verhaeltnis Elstar/Kasseler";4,4896750659678;1,26576433860473;15,924909229306;0,0106617394044928
+"Nur angenommene Reiser (nullgestutztes Poisson)";"Fest";72;157,947577030023;0,0552644487603588;"Differenz Elstar-Kasseler";0,100793197135635;-0,0814751400242719;0,283061534295541;0,55692532690216
+"Nur angenommene Reiser (nullgestutztes Poisson)";"Zufaellig_verschachtelt";72;159,696788816843;0,0542196196176038;"Differenz Elstar-Kasseler";0,100749975421929;-0,0958934071222406;0,297393357966099;0,629229182172316

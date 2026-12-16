@@ -1,0 +1,7 @@
+"modellvariante";"flaechenstruktur";"erfolgreich";"singulaer";"sd_flaeche";"sd_strauss";"konvergenzmeldung";"warnungen"
+"Alle 300 mit Analyse-Durchmesser";"Fest";TRUE;FALSE;NA;0,443457328036047;"keine";"keine"
+"Alle 300 mit Analyse-Durchmesser";"Zufaellig_verschachtelt";TRUE;FALSE;0,832735150353132;0,472222786679677;"keine";"keine"
+"Alle 300 ohne Durchmesserterm";"Fest";TRUE;FALSE;NA;0,42197590792944;"keine";"keine"
+"Alle 300 ohne Durchmesserterm";"Zufaellig_verschachtelt";TRUE;FALSE;0,809356132841605;0,456039726792002;"keine";"keine"
+"Nur direkt gemessene Durchmesser";"Fest";TRUE;FALSE;NA;0,433600589051471;"keine";"keine"
+"Nur direkt gemessene Durchmesser";"Zufaellig_verschachtelt";TRUE;FALSE;0,777771047626306;0,46544745339384;"keine";"keine"

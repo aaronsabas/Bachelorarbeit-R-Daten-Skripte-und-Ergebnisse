@@ -1,0 +1,45 @@
+DESKRIPTIVE FRAßSTELLENZAHLEN AN TAG 45
+=========================================
+
+Ausgewählte Masterdatei: D:\Bachelor\R\BA_Datensatz_R_Master_aktualisiert.xlsx
+Ausgabeordner: D:\Bachelor\R\R_Ergebnisse_Deskriptive_Frassstellen_Tag45
+
+DATENGRUNDLAGE
+--------------
+Alle Reiser an Tag 45: 300
+Davon angenommen: 72
+Davon nicht angenommen: 228
+
+ALLE REISER EINSCHLIEẞLICH NULLEN
+----------------------------------
+Cox Orange: n = 60, Mittelwert = 0,58, Median = 0,00, Spannweite = 0–11
+Kasseler Renette: n = 60, Mittelwert = 0,13, Median = 0,00, Spannweite = 0–2
+Holsteiner Cox: n = 60, Mittelwert = 0,38, Median = 0,00, Spannweite = 0–4
+Edelborsdorfer: n = 60, Mittelwert = 0,48, Median = 0,00, Spannweite = 0–7
+Elstar: n = 60, Mittelwert = 0,57, Median = 0,00, Spannweite = 0–4
+
+NUR ANGENOMMENE REISER
+-----------------------
+Cox Orange: n = 17, Mittelwert = 2,06, Median = 1,00, Spannweite = 1–11
+Kasseler Renette: n = 7, Mittelwert = 1,14, Median = 1,00, Spannweite = 1–2
+Holsteiner Cox: n = 15, Mittelwert = 1,53, Median = 1,00, Spannweite = 1–4
+Edelborsdorfer: n = 12, Mittelwert = 2,42, Median = 1,50, Spannweite = 1–7
+Elstar: n = 21, Mittelwert = 1,62, Median = 1,00, Spannweite = 1–4
+
+ABBILDUNGEN RICHTIG LESEN
+--------------------------
+Jeder farbige Punkt ist ein tatsächlich beobachteter Reiser. Die Punkte werden nur waagerecht auseinandergezogen; ihre y-Position ist nicht verändert.
+Die Box zeigt das 25.–75. Perzentil, die Linie in der Box den Median und die weiße Raute den arithmetischen Mittelwert.
+Die erste Abbildung beschreibt Fraßstellen je ausgebrachtem Reiser. Sie enthält die Nullen und verbindet deshalb Annahme und weitere Fraßintensität.
+Die zweite Abbildung beschreibt nur die weitere Fraßintensität unter bereits angenommenen Reisern. Dort kann kein Einzelwert kleiner als 1 sein.
+
+WICHTIGE GRENZE
+----------------
+Diese Ausgaben sind rein deskriptiv. Aus überlappenden Boxen oder Mittelwertunterschieden darf allein keine statistische Signifikanz abgeleitet werden. Dafür dienen die getrennten gemischten Modelle.
+
+ABBILDUNGSFORMAT
+-----------------
+Verwendete Schrift: Arial
+Titel und Achsentitel: 14 pt; Achsenwerte: 12 pt.
+Schwarze Beschriftungen, Sortenfarben und graue Gitternetzlinien entsprechen den Excel-Diagrammen.
+Zu jeder Abbildung werden eine hochauflösende PNG- und eine PDF-Datei gespeichert.

@@ -1,0 +1,94 @@
+EXPLORATIVE ANALYSE NUR UNTER ANGENOMMENEN REISERN
+===================================================
+
+Zielgröße: Stufe 2 oder 3 gegenüber Stufe 1.
+Wegen der kleinen Stichprobe nur vorsichtig interpretieren.
+
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: starke_stufe ~ apfelsorte + flaeche_id + durchmesser_01cm + (1 |      strauss_id)
+   Data: angenommene
+Control: glmerControl(optimizer = "bobyqa")
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+     95.1     115.6     -38.5      77.1        63 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-0.8907 -0.4307 -0.2750  0.4695  2.0161 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 2.996    1.731   
+Number of obs: 72, groups:  strauss_id, 39
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)
+(Intercept)                 1.85641    3.11240   0.596    0.551
+apfelsorteKasseler Renette  0.85743    1.55803   0.550    0.582
+apfelsorteHolsteiner Cox   -0.11988    1.85336  -0.065    0.948
+apfelsorteEdelborsdorfer    1.17845    1.39372   0.846    0.398
+apfelsorteElstar            1.66145    1.32094   1.258    0.208
+flaeche_idF2               -0.44153    1.39179  -0.317    0.751
+flaeche_idF3               -0.06315    1.12101  -0.056    0.955
+durchmesser_01cm           -0.91591    0.80699  -1.135    0.256
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3
+apflsrtKssR  0.325                                                
+apflsrtHlsC  0.531  0.572                                         
+apflsrtEdlb  0.353  0.564  0.598                                  
+apflsrtElst  0.451  0.623  0.661  0.683                           
+flaeche_dF2 -0.385 -0.048 -0.099 -0.124    -0.102                 
+flaeche_dF3 -0.349  0.058 -0.137  0.007    -0.041     0.331       
+drchmssr_01 -0.943 -0.474 -0.623 -0.531    -0.651     0.310  0.213
+
+Globaler Test des Sorteneffekts:
+Data: angenommene
+Models:
+fit_stark_reduziert: starke_stufe ~ flaeche_id + durchmesser_01cm + (1 | strauss_id)
+fit_stark: starke_stufe ~ apfelsorte + flaeche_id + durchmesser_01cm + (1 | strauss_id)
+                    npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)
+fit_stark_reduziert    5 91.109 102.49 -40.555    81.109                     
+fit_stark              9 95.062 115.55 -38.531    77.062 4.0468  4     0.3997
+
+Singuläres Modell:
+[1] FALSE
+
+Warnungen:
+character(0)
+
+Modelladjustierte Wahrscheinlichkeiten:
+ apfelsorte         prob     SE  df asymp.LCL asymp.UCL
+ Cox Orange       0.0734 0.0940 Inf   0.00525     0.543
+ Kasseler Renette 0.1574 0.1870 Inf   0.01163     0.748
+ Holsteiner Cox   0.0657 0.0975 Inf   0.00311     0.613
+ Edelborsdorfer   0.2048 0.1820 Inf   0.02794     0.698
+ Elstar           0.2945 0.1850 Inf   0.06775     0.706
+
+Results are averaged over the levels of: flaeche_id 
+Confidence level used: 0.95 
+Intervals are back-transformed from the logit scale 
+
+Paarweise Sortenvergleiche: Wald-z-Tests mit Tukey-Anpassung:
+p-Werte und 95%-Konfidenzintervalle sind nach Tukey angepasst.
+Odds Ratio > 1: Die zuerst genannte Sorte hat höhere Chancen
+auf Stufe 2/3 statt Stufe 1 unter den angenommenen Reisern.
+ contrast                          odds.ratio    SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ Cox Orange / Kasseler Renette          0.424 0.661 Inf   0.00605     29.74    1  -0.550  0.9819
+ Cox Orange / Holsteiner Cox            1.127 2.090 Inf   0.00719    176.87    1   0.065  1.0000
+ Cox Orange / Edelborsdorfer            0.308 0.429 Inf   0.00687     13.78    1  -0.846  0.9163
+ Cox Orange / Elstar                    0.190 0.251 Inf   0.00517      6.97    1  -1.258  0.7172
+ Kasseler Renette / Holsteiner Cox      2.657 4.250 Inf   0.03388    208.44    1   0.611  0.9734
+ Kasseler Renette / Edelborsdorfer      0.725 1.010 Inf   0.01656     31.78    1  -0.232  0.9994
+ Kasseler Renette / Elstar              0.448 0.568 Inf   0.01405     14.25    1  -0.634  0.9696
+ Holsteiner Cox / Edelborsdorfer        0.273 0.413 Inf   0.00440     16.94    1  -0.858  0.9121
+ Holsteiner Cox / Elstar                0.168 0.235 Inf   0.00376      7.55    1  -1.278  0.7051
+ Edelborsdorfer / Elstar                0.617 0.668 Inf   0.03224     11.81    1  -0.446  0.9918
+
+Results are averaged over the levels of: flaeche_id 
+Confidence level used: 0.95 
+Conf-level adjustment: tukey method for comparing a family of 5 estimates 
+Intervals are back-transformed from the log odds ratio scale 
+P value adjustment: tukey method for comparing a family of 5 estimates 
+Tests are performed on the log odds ratio scale 

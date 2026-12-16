@@ -1,0 +1,197 @@
+VERGLEICH DER FLAECHENSTRUKTUR: FRASSSTELLENZAHL
+=================================================
+
+                                          analyse        flaechenstruktur n_reiser      AIC globaler_p_wert_apfelsorte
+1              Alle 300 Reiser (Negativ-Binomial)                    Fest      300 465.8583                 0.01270305
+2              Alle 300 Reiser (Negativ-Binomial) Zufaellig_verschachtelt      300 473.4981                 0.01289240
+3 Nur angenommene Reiser (nullgestutztes Poisson)                    Fest       72 157.9476                 0.05526445
+4 Nur angenommene Reiser (nullgestutztes Poisson) Zufaellig_verschachtelt       72 159.6968                 0.05421962
+   effektmass_elstar_kasseler schaetzwert_elstar_vs_kasseler    ci_unten    ci_oben p_tukey_elstar_kasseler
+1 Verhaeltnis Elstar/Kasseler                      4.4986609  1.27053678 15.9286614              0.01035205
+2 Verhaeltnis Elstar/Kasseler                      4.4896751  1.26576434 15.9249092              0.01066174
+3   Differenz Elstar-Kasseler                      0.1007932 -0.08147514  0.2830615              0.55692533
+4   Differenz Elstar-Kasseler                      0.1007500 -0.09589341  0.2973934              0.62922918
+
+MODELLDIAGNOSTIK
+                                          analyse        flaechenstruktur erfolgreich konvergenzcode
+1              Alle 300 Reiser (Negativ-Binomial)                    Fest        TRUE              0
+2              Alle 300 Reiser (Negativ-Binomial) Zufaellig_verschachtelt        TRUE              0
+3 Nur angenommene Reiser (nullgestutztes Poisson)                    Fest        TRUE              0
+4 Nur angenommene Reiser (nullgestutztes Poisson) Zufaellig_verschachtelt        TRUE              0
+  hesse_matrix_positiv sd_flaeche sd_strauss zufallsvarianz_nahe_null warnungen_oder_fehler
+1                 TRUE         NA         NA                    FALSE                 keine
+2                 TRUE         NA         NA                    FALSE                 keine
+3                 TRUE         NA         NA                    FALSE                 keine
+4                 TRUE         NA         NA                    FALSE                 keine
+
+
+------------------------------------------------------------------------------
+Alle 300 Reiser (Negativ-Binomial)__Fest 
+ Family: nbinom2  ( log )
+Formula:          anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm +      (1 | strauss_id)
+Data: daten
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    465.9     502.9    -222.9     445.9       290 
+
+Random effects:
+
+Conditional model:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.6524   0.8077  
+Number of obs: 300, groups:  strauss_id, 60
+
+Dispersion parameter for nbinom2 family (): 1.22 
+
+Conditional model:
+                            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                 0.769693   0.891029   0.864  0.38768    
+apfelsorteKasseler Renette -1.256541   0.512587  -2.451  0.01423 *  
+apfelsorteHolsteiner Cox    0.004922   0.530335   0.009  0.99259    
+apfelsorteEdelborsdorfer   -0.082811   0.418583  -0.198  0.84317    
+apfelsorteElstar            0.247239   0.428756   0.577  0.56418    
+flaeche_idF2               -2.032033   0.455129  -4.465 8.02e-06 ***
+flaeche_idF3               -1.214961   0.393503  -3.088  0.00202 ** 
+durchmesser_01cm           -0.232121   0.219943  -1.055  0.29126    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Globaler Sortentest:
+Data: daten
+Models:
+modelle[[name]]$reduziert: anzahl_frassstellen_kumulativ ~ flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$reduziert:     (1 | strauss_id), zi=~0, disp=~1
+modelle[[name]]$voll: anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$voll:     (1 | strauss_id), zi=~0, disp=~1
+                          Df    AIC    BIC  logLik deviance  Chisq Chi Df Pr(>Chisq)  
+modelle[[name]]$reduziert  6 470.58 492.81 -229.29   458.58                           
+modelle[[name]]$voll      10 465.86 502.90 -222.93   445.86 12.725      4     0.0127 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Alle 300 Reiser (Negativ-Binomial)__Zufaellig_verschachtelt 
+ Family: nbinom2  ( log )
+Formula:          anzahl_frassstellen_kumulativ ~ apfelsorte + durchmesser_01cm +      (1 | flaeche_id/strauss_id)
+Data: daten
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    473.5     506.8    -227.7     455.5       291 
+
+Random effects:
+
+Conditional model:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.6834   0.8267  
+ flaeche_id            (Intercept) 0.5963   0.7722  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Dispersion parameter for nbinom2 family (): 1.19 
+
+Conditional model:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.38306    0.95287  -0.402   0.6877  
+apfelsorteKasseler Renette -1.27762    0.51493  -2.481   0.0131 *
+apfelsorteHolsteiner Cox   -0.03582    0.53340  -0.067   0.9465  
+apfelsorteEdelborsdorfer   -0.10455    0.42058  -0.249   0.8037  
+apfelsorteElstar            0.22416    0.43072   0.520   0.6028  
+durchmesser_01cm           -0.20822    0.22170  -0.939   0.3476  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Globaler Sortentest:
+Data: daten
+Models:
+modelle[[name]]$reduziert: anzahl_frassstellen_kumulativ ~ durchmesser_01cm + (1 | flaeche_id/strauss_id), zi=~0, disp=~1
+modelle[[name]]$voll: anzahl_frassstellen_kumulativ ~ apfelsorte + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$voll:     (1 | flaeche_id/strauss_id), zi=~0, disp=~1
+                          Df    AIC    BIC  logLik deviance Chisq Chi Df Pr(>Chisq)  
+modelle[[name]]$reduziert  5 478.19 496.71 -234.09   468.19                          
+modelle[[name]]$voll       9 473.50 506.83 -227.75   455.50 12.69      4    0.01289 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Nur angenommene Reiser (nullgestutztes Poisson)__Fest 
+ Family: truncated_poisson  ( log )
+Formula:          anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm +      (1 | strauss_id)
+Data: daten
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    157.9     178.4     -70.0     139.9        63 
+
+Random effects:
+
+Conditional model:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 2.468    1.571   
+Number of obs: 72, groups:  strauss_id, 39
+
+Conditional model:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                  1.5561     1.8241   0.853   0.3936  
+apfelsorteKasseler Renette  -2.2896     1.1374  -2.013   0.0441 *
+apfelsorteHolsteiner Cox    -0.3434     0.9412  -0.365   0.7152  
+apfelsorteEdelborsdorfer    -0.1664     0.5926  -0.281   0.7789  
+apfelsorteElstar            -0.5677     0.6623  -0.857   0.3914  
+flaeche_idF2                -1.3333     1.0359  -1.287   0.1980  
+flaeche_idF3                -1.5461     0.9520  -1.624   0.1044  
+durchmesser_01cm            -0.3797     0.4553  -0.834   0.4043  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Globaler Sortentest:
+Data: daten
+Models:
+modelle[[name]]$reduziert: anzahl_frassstellen_kumulativ ~ flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$reduziert:     (1 | strauss_id), zi=~0, disp=~1
+modelle[[name]]$voll: anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$voll:     (1 | strauss_id), zi=~0, disp=~1
+                          Df    AIC    BIC  logLik deviance  Chisq Chi Df Pr(>Chisq)  
+modelle[[name]]$reduziert  5 159.19 170.58 -74.596   149.19                           
+modelle[[name]]$voll       9 157.95 178.44 -69.974   139.95 9.2448      4    0.05526 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Nur angenommene Reiser (nullgestutztes Poisson)__Zufaellig_verschachtelt 
+ Family: truncated_poisson  ( log )
+Formula:          anzahl_frassstellen_kumulativ ~ apfelsorte + durchmesser_01cm +      (1 | flaeche_id/strauss_id)
+Data: daten
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    159.7     177.9     -71.8     143.7        64 
+
+Random effects:
+
+Conditional model:
+ Groups                Name        Variance  Std.Dev. 
+ strauss_id:flaeche_id (Intercept) 2.765e+00 1.663e+00
+ flaeche_id            (Intercept) 7.751e-09 8.804e-05
+Number of obs: 72, groups:  strauss_id:flaeche_id, 39; flaeche_id, 3
+
+Conditional model:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                 0.01097    1.66657   0.007   0.9948  
+apfelsorteKasseler Renette -2.41529    1.14080  -2.117   0.0342 *
+apfelsorteHolsteiner Cox   -0.73864    0.93241  -0.792   0.4283  
+apfelsorteEdelborsdorfer   -0.28242    0.59703  -0.473   0.6362  
+apfelsorteElstar           -0.71780    0.67340  -1.066   0.2865  
+durchmesser_01cm           -0.16010    0.44184  -0.362   0.7171  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Globaler Sortentest:
+Data: daten
+Models:
+modelle[[name]]$reduziert: anzahl_frassstellen_kumulativ ~ durchmesser_01cm + (1 | flaeche_id/strauss_id), zi=~0, disp=~1
+modelle[[name]]$voll: anzahl_frassstellen_kumulativ ~ apfelsorte + durchmesser_01cm + , zi=~0, disp=~1
+modelle[[name]]$voll:     (1 | flaeche_id/strauss_id), zi=~0, disp=~1
+                          Df    AIC    BIC  logLik deviance  Chisq Chi Df Pr(>Chisq)  
+modelle[[name]]$reduziert  4 160.99 170.09 -76.494   152.99                           
+modelle[[name]]$voll       8 159.70 177.91 -71.848   143.70 9.2912      4    0.05422 .
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

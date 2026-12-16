@@ -1,0 +1,38 @@
+ERGÄNZUNGSANALYSE: FRAßSTUFE AN TAG 45
+=========================================
+
+Analysierte Reiser: 300
+Globaler p-Wert für Apfelsorte: 0.009793
+Geschätzte Standardabweichung zwischen Sträußen: 0.5302
+
+Ein Odds Ratio über 1 in 04_Ordinales_Modell_Koeffizienten.csv bedeutet:
+Die betreffende Kategorie weist eher höhere Fraßstufen als die Referenz auf.
+
+PAARWEISE SORTENVERGLEICHE IM ORDINALEN MODELL
+Anzahl paarweiser Sortenvergleiche: 10
+Odds Ratios und Konfidenzintervalle: 12_Tukey_OddsRatios_hoehere_Frassstufen.csv
+Wald-z-Tests mit Tukey-Anpassung der p-Werte und 95%-Konfidenzintervalle.
+Odds Ratio > 1 bedeutet für die zuerst genannte Sorte höhere Chancen
+auf eine höhere statt niedrigere Fraßstufe an jeder Stufengrenze.
+Die Datei 07 enthält dieselben Vergleiche auf der latenten Modellskala.
+Die bisherige Vergleichsrichtung bleibt erhalten.
+Bei umgekehrter Richtung: Kehrwert des Odds Ratios und der CI-Grenzen,
+wobei die bisherige obere zur neuen unteren Grenze wird und umgekehrt.
+Die p-Werte ändern sich durch die Umrechnung nicht.
+
+Wichtig:
+Die ordinale Hauptanalyse nutzt alle vier Stufen gemeinsam. Die zusätzliche Analyse Stufe 2/3 gegenüber Stufe 1 betrachtet nur angenommene Reiser und ist wegen der kleineren Fallzahl explorativ.
+
+TEILANALYSE NUR UNTER ANGENOMMENEN REISERN
+Analysierte angenommene Reiser: 72
+Globaler p-Wert für Apfelsorte in der Teilanalyse: 0.3997
+Anzahl paarweiser Sortenvergleiche: 10
+Wald-z-Tests mit Tukey-Anpassung der p-Werte und 95%-Konfidenzintervalle.
+Ergebnistabelle: 11_Explorativ_Tukey_Sortenvergleiche_angenommene_Reiser.csv
+Odds Ratio > 1 bedeutet für die zuerst genannte Sorte höhere Chancen
+auf Stufe 2/3 statt Stufe 1 unter den bereits angenommenen Reisern.
+
+Mindestens eine Stufe kommt insgesamt weniger als zehnmal vor.
+Deshalb müssen das ordinale Modell und insbesondere Einzelvergleiche
+vorsichtig interpretiert werden.
+Stufe 2: n = 7

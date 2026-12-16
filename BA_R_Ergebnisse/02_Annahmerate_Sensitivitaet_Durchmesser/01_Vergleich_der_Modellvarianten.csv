@@ -1,0 +1,4 @@
+"modellvariante";"n_reiser";"globaler_p_wert_apfelsorte";"p_wert_durchmesser";"odds_ratio_elstar_zu_kasseler";"p_tukey_elstar_kasseler";"singulaer";"warnungen"
+"Hauptmodell: alle 300, mit Analyse-Durchmesser";300;0,0149712094848492;0,446110256092184;5,30040645975042;0,0145153865227563;FALSE;"keine"
+"Alle 300, ohne Durchmesserterm";300;0,0157806193106019;NA;5,04828044438763;0,0172398670855443;FALSE;"keine"
+"Nur 289 gemessene Durchmesser";289;0,0145294409584613;0,482641966659418;5,32850202390197;0,0144004280332429;FALSE;"keine"

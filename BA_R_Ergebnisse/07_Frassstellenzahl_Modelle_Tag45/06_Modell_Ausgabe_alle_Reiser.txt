@@ -1,0 +1,81 @@
+FRASSSTELLENZAHL: ALLE 300 REISER
+=================================
+
+Gewählte Modellfamilie: Negativ-Binomial 
+
+Vergleich Poisson und Negativ-Binomial:
+            modell      AIC delta_AIC dispersion_pearson konvergiert
+1          Poisson 484.6629   18.8046          0.8443021        TRUE
+2 Negativ-Binomial 465.8583    0.0000          0.6768481        TRUE
+
+Vollständiges gewähltes Modell:
+ Family: nbinom2  ( log )
+Formula:          anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm +      (1 | strauss_id)
+Data: endpunkt45
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    465.9     502.9    -222.9     445.9       290 
+
+Random effects:
+
+Conditional model:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.6524   0.8077  
+Number of obs: 300, groups:  strauss_id, 60
+
+Dispersion parameter for nbinom2 family (): 1.22 
+
+Conditional model:
+                            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                 0.769693   0.891029   0.864  0.38768    
+apfelsorteKasseler Renette -1.256541   0.512587  -2.451  0.01423 *  
+apfelsorteHolsteiner Cox    0.004922   0.530335   0.009  0.99259    
+apfelsorteEdelborsdorfer   -0.082811   0.418583  -0.198  0.84317    
+apfelsorteElstar            0.247239   0.428756   0.577  0.56418    
+flaeche_idF2               -2.032033   0.455129  -4.465 8.02e-06 ***
+flaeche_idF3               -1.214961   0.393503  -3.088  0.00202 ** 
+durchmesser_01cm           -0.232121   0.219943  -1.055  0.29126    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Globaler Likelihood-Ratio-Test des Sorteneffekts:
+Data: endpunkt45
+Models:
+modell_reduziert_alle: anzahl_frassstellen_kumulativ ~ flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modell_reduziert_alle:     (1 | strauss_id), zi=~0, disp=~1
+modell_alle: anzahl_frassstellen_kumulativ ~ apfelsorte + flaeche_id + durchmesser_01cm + , zi=~0, disp=~1
+modell_alle:     (1 | strauss_id), zi=~0, disp=~1
+                      Df    AIC    BIC  logLik deviance  Chisq Chi Df Pr(>Chisq)  
+modell_reduziert_alle  6 470.58 492.81 -229.29   458.58                           
+modell_alle           10 465.86 502.90 -222.93   445.86 12.725      4     0.0127 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Modelladjustierte erwartete Fraßstellenzahl:
+ apfelsorte       response     SE  df asymp.LCL asymp.UCL
+ Cox Orange         0.2507 0.0937 Inf    0.1205     0.522
+ Kasseler Renette   0.0714 0.0311 Inf    0.0304     0.168
+ Holsteiner Cox     0.2520 0.0892 Inf    0.1259     0.504
+ Edelborsdorfer     0.2308 0.0713 Inf    0.1260     0.423
+ Elstar             0.3211 0.0919 Inf    0.1832     0.563
+
+Results are averaged over the levels of: flaeche_id 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log scale 
+
+Tukey-korrigierte Sortenvergleiche:
+ contrast                          ratio    SE  df null z.ratio p.value
+ Cox Orange / Kasseler Renette     3.513 1.800 Inf    1   2.451  0.1020
+ Cox Orange / Holsteiner Cox       0.995 0.528 Inf    1  -0.009  1.0000
+ Cox Orange / Edelborsdorfer       1.086 0.455 Inf    1   0.198  0.9997
+ Cox Orange / Elstar               0.781 0.335 Inf    1  -0.577  0.9785
+ Kasseler Renette / Holsteiner Cox 0.283 0.144 Inf    1  -2.474  0.0966
+ Kasseler Renette / Edelborsdorfer 0.309 0.145 Inf    1  -2.494  0.0918
+ Kasseler Renette / Elstar         0.222 0.103 Inf    1  -3.244  0.0104
+ Holsteiner Cox / Edelborsdorfer   1.092 0.444 Inf    1   0.216  0.9995
+ Holsteiner Cox / Elstar           0.785 0.299 Inf    1  -0.637  0.9691
+ Edelborsdorfer / Elstar           0.719 0.251 Inf    1  -0.946  0.8790
+
+Results are averaged over the levels of: flaeche_id 
+P value adjustment: tukey method for comparing a family of 5 estimates 
+Tests are performed on the log scale 

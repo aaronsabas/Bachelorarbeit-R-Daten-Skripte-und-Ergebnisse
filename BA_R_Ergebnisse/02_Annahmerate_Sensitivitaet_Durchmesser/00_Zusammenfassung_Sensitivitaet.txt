@@ -1,0 +1,15 @@
+SENSITIVITÄTSANALYSE DES STECKREISERDURCHMESSERS
+=================================================
+
+Imputierte Analyse-Durchmesser: 11
+Direkt gemessene Durchmesser: 289
+
+Das Hauptmodell bleibt die Variante mit allen 300 Reisern und
+durchmesser_cm_analyse. Die anderen Varianten sind Robustheitsprüfungen.
+
+Die Signifikanzentscheidung des globalen Sorteneffekts ist in allen drei Modellvarianten gleich.
+
+Auch die Tukey-korrigierte Signifikanzentscheidung für Elstar gegenüber Kasseler Renette ist in allen drei Varianten gleich.
+
+Für die inhaltliche Bewertung zusätzlich die geschätzten Wahrscheinlichkeiten,
+Odds Ratios und Konfidenzintervalle vergleichen, nicht nur p < 0,05.

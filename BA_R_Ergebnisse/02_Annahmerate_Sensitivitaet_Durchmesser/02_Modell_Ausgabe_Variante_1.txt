@@ -1,0 +1,95 @@
+SENSITIVITÄTSANALYSE
+=====================
+
+Modellvariante:
+ Hauptmodell: alle 300, mit Analyse-Durchmesser 
+
+Anzahl Reiser: 300 
+
+Vollständiges Modell:
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_analyse_01cm +      (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa")
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    304.0     337.3    -143.0     286.0       291 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4074 -0.5173 -0.3444 -0.1722  4.0380 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1967   0.4435  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                  0.6968     0.9791   0.712 0.476665    
+apfelsorteKasseler Renette  -1.0689     0.5791  -1.846 0.064941 .  
+apfelsorteHolsteiner Cox     0.1325     0.6272   0.211 0.832618    
+apfelsorteEdelborsdorfer    -0.3446     0.5287  -0.652 0.514581    
+apfelsorteElstar             0.5989     0.5284   1.133 0.257020    
+flaeche_idF2                -2.1268     0.4525  -4.700  2.6e-06 ***
+flaeche_idF3                -1.2928     0.3768  -3.431 0.000602 ***
+durchmesser_analyse_01cm    -0.1865     0.2448  -0.762 0.446110    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3
+apflsrtKssR  0.186                                                
+apflsrtHlsC  0.486  0.551                                         
+apflsrtEdlb  0.238  0.515  0.621                                  
+apflsrtElst  0.351  0.544  0.695  0.615                           
+flaeche_dF2 -0.335 -0.002 -0.138 -0.056    -0.165                 
+flaeche_dF3 -0.245  0.039 -0.054 -0.007    -0.080     0.399       
+drchmss__01 -0.928 -0.401 -0.697 -0.466    -0.576     0.219  0.095
+
+Globaler Test des Sorteneffekts:
+Data: daten
+Models:
+reduziert: angenommen ~ flaeche_id + durchmesser_analyse_01cm + (1 | strauss_id)
+voll: angenommen ~ apfelsorte + flaeche_id + durchmesser_analyse_01cm + (1 | strauss_id)
+          npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+reduziert    5 308.30 326.82 -149.15    298.30                       
+voll         9 303.96 337.29 -142.98    285.96 12.344  4    0.01497 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Singuläres Modell:
+[1] FALSE
+
+Warnungen:
+character(0)
+
+Modelladjustierte Annahmeraten:
+ apfelsorte         prob     SE  df asymp.LCL asymp.UCL
+ Cox Orange       0.2136 0.0709 Inf    0.1062     0.383
+ Kasseler Renette 0.0853 0.0355 Inf    0.0369     0.185
+ Holsteiner Cox   0.2367 0.0690 Inf    0.1279     0.396
+ Edelborsdorfer   0.1614 0.0501 Inf    0.0852     0.285
+ Elstar           0.3308 0.0687 Inf    0.2120     0.476
+
+Results are averaged over the levels of: flaeche_id 
+Confidence level used: 0.95 
+Intervals are back-transformed from the logit scale 
+
+Tukey-korrigierte Paarvergleiche:
+ contrast                          odds.ratio    SE  df null z.ratio p.value
+ Cox Orange / Kasseler Renette          2.912 1.690 Inf    1   1.846  0.3472
+ Cox Orange / Holsteiner Cox            0.876 0.549 Inf    1  -0.211  0.9996
+ Cox Orange / Edelborsdorfer            1.411 0.746 Inf    1   0.652  0.9664
+ Cox Orange / Elstar                    0.549 0.290 Inf    1  -1.133  0.7888
+ Kasseler Renette / Holsteiner Cox      0.301 0.172 Inf    1  -2.097  0.2215
+ Kasseler Renette / Edelborsdorfer      0.485 0.265 Inf    1  -1.323  0.6766
+ Kasseler Renette / Elstar              0.189 0.100 Inf    1  -3.141  0.0145
+ Holsteiner Cox / Edelborsdorfer        1.611 0.823 Inf    1   0.934  0.8837
+ Holsteiner Cox / Elstar                0.627 0.289 Inf    1  -1.013  0.8493
+ Edelborsdorfer / Elstar                0.389 0.181 Inf    1  -2.034  0.2499
+
+Results are averaged over the levels of: flaeche_id 
+P value adjustment: tukey method for comparing a family of 5 estimates 
+Tests are performed on the log odds ratio scale 

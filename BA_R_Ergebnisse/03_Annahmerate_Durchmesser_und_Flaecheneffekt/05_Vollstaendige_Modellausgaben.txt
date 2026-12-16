@@ -1,0 +1,356 @@
+VERGLEICH DER FLAECHENSTRUKTUR: ANNAHME BIS TAG 45
+======================================================
+
+                    modellvariante        flaechenstruktur n_reiser      AIC globaler_p_wert_apfelsorte
+1 Alle 300 mit Analyse-Durchmesser                    Fest      300 303.9564                 0.01497121
+2 Alle 300 mit Analyse-Durchmesser Zufaellig_verschachtelt      300 311.8392                 0.01589647
+3    Alle 300 ohne Durchmesserterm                    Fest      300 302.5410                 0.01578062
+4    Alle 300 ohne Durchmesserterm Zufaellig_verschachtelt      300 310.2836                 0.01626340
+5 Nur direkt gemessene Durchmesser                    Fest      289 301.5450                 0.01452944
+6 Nur direkt gemessene Durchmesser Zufaellig_verschachtelt      289 309.0489                 0.01532935
+  p_wert_durchmesser odds_ratio_elstar_zu_kasseler ci_unten  ci_oben p_tukey_elstar_kasseler
+1          0.4461103                      5.300406 1.245630 22.55430              0.01451539
+2          0.5016651                      5.194667 1.253904 21.52044              0.01358270
+3                 NA                      5.048280 1.207715 21.10194              0.01723987
+4                 NA                      4.992645 1.222627 20.38766              0.01568098
+5          0.4826420                      5.328502 1.247916 22.75228              0.01440043
+6          0.5467644                      5.226989 1.255039 21.76937              0.01357748
+
+MODELLDIAGNOSTIK
+                    modellvariante        flaechenstruktur erfolgreich singulaer sd_flaeche sd_strauss konvergenzmeldung
+1 Alle 300 mit Analyse-Durchmesser                    Fest        TRUE     FALSE         NA  0.4434573             keine
+2 Alle 300 mit Analyse-Durchmesser Zufaellig_verschachtelt        TRUE     FALSE  0.8327352  0.4722228             keine
+3    Alle 300 ohne Durchmesserterm                    Fest        TRUE     FALSE         NA  0.4219759             keine
+4    Alle 300 ohne Durchmesserterm Zufaellig_verschachtelt        TRUE     FALSE  0.8093561  0.4560397             keine
+5 Nur direkt gemessene Durchmesser                    Fest        TRUE     FALSE         NA  0.4336006             keine
+6 Nur direkt gemessene Durchmesser Zufaellig_verschachtelt        TRUE     FALSE  0.7777710  0.4654475             keine
+  warnungen
+1     keine
+2     keine
+3     keine
+4     keine
+5     keine
+6     keine
+
+
+------------------------------------------------------------------------------
+Alle 300 mit Analyse-Durchmesser__Fest 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_analyse_01cm +      (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    304.0     337.3    -143.0     286.0       291 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4074 -0.5173 -0.3444 -0.1722  4.0380 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1967   0.4435  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                  0.6968     0.9791   0.712 0.476665    
+apfelsorteKasseler Renette  -1.0689     0.5791  -1.846 0.064941 .  
+apfelsorteHolsteiner Cox     0.1325     0.6272   0.211 0.832618    
+apfelsorteEdelborsdorfer    -0.3446     0.5287  -0.652 0.514581    
+apfelsorteElstar             0.5989     0.5284   1.133 0.257020    
+flaeche_idF2                -2.1268     0.4525  -4.700  2.6e-06 ***
+flaeche_idF3                -1.2928     0.3768  -3.431 0.000602 ***
+durchmesser_analyse_01cm    -0.1865     0.2448  -0.762 0.446110    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3
+apflsrtKssR  0.186                                                
+apflsrtHlsC  0.486  0.551                                         
+apflsrtEdlb  0.238  0.515  0.621                                  
+apflsrtElst  0.351  0.544  0.695  0.615                           
+flaeche_dF2 -0.335 -0.002 -0.138 -0.056    -0.165                 
+flaeche_dF3 -0.245  0.039 -0.054 -0.007    -0.080     0.399       
+drchmss__01 -0.928 -0.401 -0.697 -0.466    -0.576     0.219  0.095
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ flaeche_id + durchmesser_analyse_01cm + (1 | strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + flaeche_id + durchmesser_analyse_01cm + (1 | strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    5 308.30 326.82 -149.15    298.30                       
+modell_speicher[[name]]$voll         9 303.96 337.29 -142.98    285.96 12.344  4    0.01497 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Alle 300 mit Analyse-Durchmesser__Zufaellig_verschachtelt 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + durchmesser_analyse_01cm + (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    311.8     341.5    -147.9     295.8       292 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.3566 -0.5216 -0.3700 -0.1905  3.5944 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2230   0.4722  
+ flaeche_id            (Intercept) 0.6934   0.8327  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.52050    1.03398  -0.503   0.6147  
+apfelsorteKasseler Renette -1.08243    0.57187  -1.893   0.0584 .
+apfelsorteHolsteiner Cox    0.09134    0.61820   0.148   0.8825  
+apfelsorteEdelborsdorfer   -0.36521    0.52044  -0.702   0.4828  
+apfelsorteElstar            0.56520    0.51962   1.088   0.2767  
+durchmesser_analyse_01cm   -0.16274    0.24222  -0.672   0.5017  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl
+apflsrtKssR  0.188                                  
+apflsrtHlsC  0.433  0.556                           
+apflsrtEdlb  0.217  0.517  0.622                    
+apflsrtElst  0.297  0.548  0.695  0.615             
+drchmss__01 -0.829 -0.410 -0.699 -0.468    -0.575   
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ 1 + durchmesser_analyse_01cm + (1 | flaeche_id/strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + durchmesser_analyse_01cm + (1 | flaeche_id/strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    4 316.04 330.86 -154.02    308.04                       
+modell_speicher[[name]]$voll         8 311.84 341.47 -147.92    295.84 12.204  4     0.0159 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Alle 300 ohne Durchmesserterm__Fest 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    302.5     332.2    -143.3     286.5       292 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.2843 -0.5010 -0.3445 -0.1844  4.2404 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.1781   0.422   
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                            Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                 0.004321   0.362928   0.012 0.990500    
+apfelsorteKasseler Renette -1.250276   0.528609  -2.365 0.018019 *  
+apfelsorteHolsteiner Cox   -0.200988   0.448529  -0.448 0.654077    
+apfelsorteEdelborsdorfer   -0.534686   0.466531  -1.146 0.251759    
+apfelsorteElstar            0.368771   0.430896   0.856 0.392095    
+flaeche_idF2               -2.057599   0.437451  -4.704 2.56e-06 ***
+flaeche_idF3               -1.270970   0.371961  -3.417 0.000633 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2
+apflsrtKssR -0.541                                         
+apflsrtHlsC -0.604  0.414                                  
+apflsrtEdlb -0.593  0.404  0.466                           
+apflsrtElst -0.604  0.417  0.500  0.478                    
+flaeche_dF2 -0.359  0.092  0.022  0.053    -0.046          
+flaeche_dF3 -0.418  0.082  0.018  0.045    -0.035     0.387
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ flaeche_id + (1 | strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + flaeche_id + (1 | strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    4 306.76 321.58 -149.38    298.76                       
+modell_speicher[[name]]$voll         8 302.54 332.17 -143.27    286.54 12.221  4    0.01578 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Alle 300 ohne Durchmesserterm__Zufaellig_verschachtelt 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    310.3     336.2    -148.1     296.3       293 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.2526 -0.5055 -0.3750 -0.2015  3.7525 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2080   0.4560  
+ flaeche_id            (Intercept) 0.6551   0.8094  
+Number of obs: 300, groups:  strauss_id:flaeche_id, 60; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                 -1.0989     0.5670  -1.938   0.0526 .
+apfelsorteKasseler Renette  -1.2425     0.5202  -2.389   0.0169 *
+apfelsorteHolsteiner Cox    -0.1993     0.4416  -0.451   0.6518  
+apfelsorteEdelborsdorfer    -0.5305     0.4592  -1.155   0.2480  
+apfelsorteElstar             0.3655     0.4245   0.861   0.3893  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd
+apflsrtKssR -0.303                        
+apflsrtHlsC -0.372  0.414                 
+apflsrtEdlb -0.352  0.404  0.466          
+apflsrtElst -0.398  0.418  0.500  0.478   
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ 1 + (1 | flaeche_id/strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + (1 | flaeche_id/strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    3 314.44 325.55 -154.22    308.44                       
+modell_speicher[[name]]$voll         7 310.28 336.21 -148.14    296.28 12.151  4    0.01626 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Nur direkt gemessene Durchmesser__Fest 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + flaeche_id + durchmesser_gemessen_01cm +      (1 | strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    301.5     334.5    -141.8     283.5       280 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.4041 -0.5150 -0.3625 -0.1742  3.8327 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.188    0.4336  
+Number of obs: 289, groups:  strauss_id, 59
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)    
+(Intercept)                  0.6233     0.9736   0.640 0.522081    
+apfelsorteKasseler Renette  -1.0640     0.5784  -1.840 0.065833 .  
+apfelsorteHolsteiner Cox     0.1287     0.6244   0.206 0.836672    
+apfelsorteEdelborsdorfer    -0.3577     0.5269  -0.679 0.497216    
+apfelsorteElstar             0.6090     0.5267   1.156 0.247515    
+flaeche_idF2                -1.9852     0.4532  -4.380 1.19e-05 ***
+flaeche_idF3                -1.2898     0.3753  -3.437 0.000589 ***
+durchmesser_gemessen_01cm   -0.1707     0.2431  -0.702 0.482642    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl flc_F2 flc_F3
+apflsrtKssR  0.184                                                
+apflsrtHlsC  0.481  0.549                                         
+apflsrtEdlb  0.236  0.513  0.620                                  
+apflsrtElst  0.344  0.540  0.689  0.612                           
+flaeche_dF2 -0.343  0.000 -0.136 -0.061    -0.158                 
+flaeche_dF3 -0.241  0.040 -0.053 -0.005    -0.081     0.393       
+drchmss__01 -0.927 -0.399 -0.694 -0.466    -0.570     0.226  0.092
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ flaeche_id + durchmesser_gemessen_01cm + (1 | strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + flaeche_id + durchmesser_gemessen_01cm + (1 | strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    5 305.96 324.29 -147.98    295.96                       
+modell_speicher[[name]]$voll         9 301.55 334.54 -141.77    283.55 12.413  4    0.01453 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+------------------------------------------------------------------------------
+Nur direkt gemessene Durchmesser__Zufaellig_verschachtelt 
+------------------------------------------------------------------------------ 
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte + durchmesser_gemessen_01cm + (1 | flaeche_id/strauss_id)
+   Data: daten
+Control: glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 2e+05))
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    309.0     338.4    -146.5     293.0       281 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.3507 -0.5300 -0.3776 -0.1964  3.4091 
+
+Random effects:
+ Groups                Name        Variance Std.Dev.
+ strauss_id:flaeche_id (Intercept) 0.2166   0.4654  
+ flaeche_id            (Intercept) 0.6049   0.7778  
+Number of obs: 289, groups:  strauss_id:flaeche_id, 59; flaeche_id, 3
+
+Fixed effects:
+                           Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                -0.55206    1.01435  -0.544   0.5863  
+apfelsorteKasseler Renette -1.07690    0.57160  -1.884   0.0596 .
+apfelsorteHolsteiner Cox    0.08745    0.61575   0.142   0.8871  
+apfelsorteEdelborsdorfer   -0.38015    0.51877  -0.733   0.4637  
+apfelsorteElstar            0.57694    0.51843   1.113   0.2658  
+durchmesser_gemessen_01cm  -0.14499    0.24060  -0.603   0.5468  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Correlation of Fixed Effects:
+            (Intr) apflKR apflHC apflsrtEd apflsrtEl
+apflsrtKssR  0.189                                  
+apflsrtHlsC  0.434  0.553                           
+apflsrtEdlb  0.217  0.516  0.620                    
+apflsrtElst  0.295  0.543  0.689  0.612             
+drchmss__01 -0.839 -0.408 -0.695 -0.466    -0.568   
+
+Globaler Sortentest:
+Data: daten
+Models:
+modell_speicher[[name]]$reduziert: angenommen ~ 1 + durchmesser_gemessen_01cm + (1 | flaeche_id/strauss_id)
+modell_speicher[[name]]$voll: angenommen ~ apfelsorte + durchmesser_gemessen_01cm + (1 | flaeche_id/strauss_id)
+                                  npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)  
+modell_speicher[[name]]$reduziert    4 313.34 328.00 -152.67    305.34                       
+modell_speicher[[name]]$voll         8 309.05 338.38 -146.52    293.05 12.289  4    0.01533 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

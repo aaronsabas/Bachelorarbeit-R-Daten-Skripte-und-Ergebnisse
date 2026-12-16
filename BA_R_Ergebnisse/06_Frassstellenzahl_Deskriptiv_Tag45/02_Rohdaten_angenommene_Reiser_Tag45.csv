@@ -1,0 +1,73 @@
+"reiser_id";"strauss_id";"flaeche_id";"apfelsorte";"frassstufe_reiser";"anzahl_frassstellen";"angenommen"
+"F1_R1_S01_a";"F1_R1_S01";"F1";"Cox Orange";2;1;TRUE
+"F1_R1_S04_a";"F1_R1_S04";"F1";"Cox Orange";1;1;TRUE
+"F1_R1_S05_a";"F1_R1_S05";"F1";"Cox Orange";1;1;TRUE
+"F1_R1_S07_a";"F1_R1_S07";"F1";"Cox Orange";1;5;TRUE
+"F1_R2_S15_a";"F1_R2_S15";"F1";"Cox Orange";1;1;TRUE
+"F1_R2_S16_a";"F1_R2_S16";"F1";"Cox Orange";1;3;TRUE
+"F1_R2_S17_a";"F1_R2_S17";"F1";"Cox Orange";1;1;TRUE
+"F1_R2_S18_a";"F1_R2_S18";"F1";"Cox Orange";1;2;TRUE
+"F2_R1_S03_a";"F2_R1_S03";"F2";"Cox Orange";1;1;TRUE
+"F2_R2_S12_a";"F2_R2_S12";"F2";"Cox Orange";1;1;TRUE
+"F2_R2_S14_a";"F2_R2_S14";"F2";"Cox Orange";1;1;TRUE
+"F3_R1_S03_a";"F3_R1_S03";"F3";"Cox Orange";1;1;TRUE
+"F3_R1_S06_a";"F3_R1_S06";"F3";"Cox Orange";3;11;TRUE
+"F3_R1_S07_a";"F3_R1_S07";"F3";"Cox Orange";2;2;TRUE
+"F3_R2_S13_a";"F3_R2_S13";"F3";"Cox Orange";1;1;TRUE
+"F3_R2_S16_a";"F3_R2_S16";"F3";"Cox Orange";2;1;TRUE
+"F3_R2_S20_a";"F3_R2_S20";"F3";"Cox Orange";1;1;TRUE
+"F1_R1_S01_b";"F1_R1_S01";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R1_S03_b";"F1_R1_S03";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R1_S05_b";"F1_R1_S05";"F1";"Kasseler Renette";3;1;TRUE
+"F1_R1_S07_b";"F1_R1_S07";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R2_S18_b";"F1_R2_S18";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R2_S19_b";"F1_R2_S19";"F1";"Kasseler Renette";1;1;TRUE
+"F2_R1_S08_b";"F2_R1_S08";"F2";"Kasseler Renette";3;2;TRUE
+"F1_R1_S01_c";"F1_R1_S01";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R1_S08_c";"F1_R1_S08";"F1";"Holsteiner Cox";1;3;TRUE
+"F1_R1_S09_c";"F1_R1_S09";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R2_S12_c";"F1_R2_S12";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R2_S15_c";"F1_R2_S15";"F1";"Holsteiner Cox";1;2;TRUE
+"F1_R2_S18_c";"F1_R2_S18";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R2_S20_c";"F1_R2_S20";"F1";"Holsteiner Cox";3;4;TRUE
+"F2_R1_S08_c";"F2_R1_S08";"F2";"Holsteiner Cox";1;1;TRUE
+"F2_R2_S20_c";"F2_R2_S20";"F2";"Holsteiner Cox";1;1;TRUE
+"F3_R1_S02_c";"F3_R1_S02";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R1_S06_c";"F3_R1_S06";"F3";"Holsteiner Cox";2;3;TRUE
+"F3_R1_S10_c";"F3_R1_S10";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S11_c";"F3_R2_S11";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S16_c";"F3_R2_S16";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S17_c";"F3_R2_S17";"F3";"Holsteiner Cox";1;1;TRUE
+"F1_R1_S05_d";"F1_R1_S05";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R1_S07_d";"F1_R1_S07";"F1";"Edelborsdorfer";1;3;TRUE
+"F1_R1_S08_d";"F1_R1_S08";"F1";"Edelborsdorfer";3;7;TRUE
+"F1_R2_S11_d";"F1_R2_S11";"F1";"Edelborsdorfer";1;2;TRUE
+"F1_R2_S12_d";"F1_R2_S12";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R2_S16_d";"F1_R2_S16";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R2_S19_d";"F1_R2_S19";"F1";"Edelborsdorfer";3;7;TRUE
+"F1_R2_S20_d";"F1_R2_S20";"F1";"Edelborsdorfer";2;2;TRUE
+"F2_R1_S06_d";"F2_R1_S06";"F2";"Edelborsdorfer";1;1;TRUE
+"F2_R2_S16_d";"F2_R2_S16";"F2";"Edelborsdorfer";3;2;TRUE
+"F3_R2_S11_d";"F3_R2_S11";"F3";"Edelborsdorfer";1;1;TRUE
+"F3_R2_S13_d";"F3_R2_S13";"F3";"Edelborsdorfer";1;1;TRUE
+"F1_R1_S01_e";"F1_R1_S01";"F1";"Elstar";1;1;TRUE
+"F1_R1_S02_e";"F1_R1_S02";"F1";"Elstar";1;1;TRUE
+"F1_R1_S03_e";"F1_R1_S03";"F1";"Elstar";3;4;TRUE
+"F1_R1_S04_e";"F1_R1_S04";"F1";"Elstar";1;1;TRUE
+"F1_R1_S07_e";"F1_R1_S07";"F1";"Elstar";1;2;TRUE
+"F1_R1_S08_e";"F1_R1_S08";"F1";"Elstar";3;4;TRUE
+"F1_R1_S09_e";"F1_R1_S09";"F1";"Elstar";2;1;TRUE
+"F1_R1_S10_e";"F1_R1_S10";"F1";"Elstar";1;1;TRUE
+"F1_R2_S14_e";"F1_R2_S14";"F1";"Elstar";1;1;TRUE
+"F1_R2_S15_e";"F1_R2_S15";"F1";"Elstar";1;1;TRUE
+"F1_R2_S16_e";"F1_R2_S16";"F1";"Elstar";1;2;TRUE
+"F1_R2_S17_e";"F1_R2_S17";"F1";"Elstar";3;1;TRUE
+"F1_R2_S19_e";"F1_R2_S19";"F1";"Elstar";3;4;TRUE
+"F1_R2_S20_e";"F1_R2_S20";"F1";"Elstar";2;2;TRUE
+"F2_R1_S02_e";"F2_R1_S02";"F2";"Elstar";1;1;TRUE
+"F2_R1_S08_e";"F2_R1_S08";"F2";"Elstar";3;2;TRUE
+"F3_R1_S03_e";"F3_R1_S03";"F3";"Elstar";1;1;TRUE
+"F3_R1_S08_e";"F3_R1_S08";"F3";"Elstar";1;1;TRUE
+"F3_R1_S09_e";"F3_R1_S09";"F3";"Elstar";1;1;TRUE
+"F3_R2_S15_e";"F3_R2_S15";"F3";"Elstar";3;1;TRUE
+"F3_R2_S16_e";"F3_R2_S16";"F3";"Elstar";1;1;TRUE

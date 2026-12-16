@@ -1,0 +1,21 @@
+WALLABSTAND UND ANNAHME BIS TAG 45
+
+Endpunkt 2026-06-29
+Reiser 300 in 60 Sträußen.
+Imputierte Durchmesser 11
+Annahme bedeutet Fraßstufe 1, 2 oder 3.
+Fläche, Apfelsorte und Durchmesser sind feste Effekte. Der Strauß ist ein Zufallseffekt.
+Wallabstand wird als linearer Zusammenhang auf der Logitskala geprüft.
+
+Likelihood-Ratio-Test. p = 0,5565
+Odds Ratio pro einem Meter näher. 1,12 mit 95%-Konfidenzintervall 0,76 bis 1,65
+Die Schätzung weist auf höhere Annahmechancen näher am Wall hin.
+Kein statistisch nachweisbarer Abstandszusammenhang. Das beweist keinen fehlenden Einfluss.
+
+Odds Ratio ist ein Chancenverhältnis. Es ist kein Verhältnis der Annahmeraten.
+Der Vergleich gilt bei gleicher Fläche, Sorte und gleichem Durchmesser.
+Die Abstandsvariation ist auf einigen Flächen klein. Sie steht in 03_Wallabstaende_je_Flaeche.csv.
+Die Daten zeigen einen Zusammenhang, keine bewiesene Wirkung des Walls.
+Tests stehen in 04_Test_Wallabstand.csv. Der Effekt steht in 06_Effekt_pro_Meter_naeher.csv.
+Diagnostik steht in 91_Modelldiagnostik.csv. Warnungen stehen in 90_Warnungen.csv.
+Abbildungsschrift Arial

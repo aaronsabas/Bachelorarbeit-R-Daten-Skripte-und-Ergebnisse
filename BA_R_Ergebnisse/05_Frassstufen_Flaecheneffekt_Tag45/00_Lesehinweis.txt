@@ -1,0 +1,22 @@
+VERGLEICH FESTE GEGEN ZUFAELLIGE FLAECHE: FRASSSTUFE
+=====================================================
+
+Die ordinale Hauptanalyse beruecksichtigt die Ordnung 0 < 1 < 2 < 3.
+Die zweite Analyse (Stufe 2/3 statt 1) ist nur ergaenzend und explorativ.
+Verglichen wird jeweils die Behandlung der Flaeche.
+
+Bei beiden Analysen werden alle Sortenpaare je Flaechenstruktur verglichen.
+Die Tukey-Anpassung erfolgt getrennt fuer jedes Modell.
+03_Tukey_Ordinales_Modell.csv enthaelt die Vergleiche fuer Stufe 0 bis 3.
+06_Tukey_Stufe2oder3_unter_angenommenen_Reisern.csv enthaelt die
+Vergleiche fuer Stufe 2/3 statt Stufe 1 unter angenommenen Reisern.
+Bei fuenf vorhandenen Sorten sind dies zehn Vergleiche je Modell,
+also 20 Zeilen in der jeweiligen Tabelle bei zwei Flaechenstrukturen.
+Odds Ratios in der Teilanalyse beziehen sich auf die zuerst genannte
+Sorte im Verhaeltnis zur zweiten Sorte. Werte ueber 1 bedeuten hoehere
+Chancen auf Stufe 2/3 statt Stufe 1 unter angenommenen Reisern.
+Die Tests werden unabhaengig von der Signifikanz des globalen Tests berechnet.
+Die neue Tabelle wird bei jedem erfolgreichen Durchlauf ueberschrieben.
+
+Bei nur drei Flaechen kann die Flaechenvarianz instabil oder nahe null sein.
+Die Strauss-IDs wurden als flaechenuebergreifend eindeutig geprueft.

@@ -1,0 +1,301 @@
+"reiser_id";"strauss_id";"flaeche_id";"apfelsorte";"frassstufe_reiser";"anzahl_frassstellen";"angenommen"
+"F1_R1_S01_a";"F1_R1_S01";"F1";"Cox Orange";2;1;TRUE
+"F1_R1_S02_a";"F1_R1_S02";"F1";"Cox Orange";0;0;FALSE
+"F1_R1_S03_a";"F1_R1_S03";"F1";"Cox Orange";0;0;FALSE
+"F1_R1_S04_a";"F1_R1_S04";"F1";"Cox Orange";1;1;TRUE
+"F1_R1_S05_a";"F1_R1_S05";"F1";"Cox Orange";1;1;TRUE
+"F1_R1_S06_a";"F1_R1_S06";"F1";"Cox Orange";0;0;FALSE
+"F1_R1_S07_a";"F1_R1_S07";"F1";"Cox Orange";1;5;TRUE
+"F1_R1_S08_a";"F1_R1_S08";"F1";"Cox Orange";0;0;FALSE
+"F1_R1_S09_a";"F1_R1_S09";"F1";"Cox Orange";0;0;FALSE
+"F1_R1_S10_a";"F1_R1_S10";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S11_a";"F1_R2_S11";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S12_a";"F1_R2_S12";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S13_a";"F1_R2_S13";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S14_a";"F1_R2_S14";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S15_a";"F1_R2_S15";"F1";"Cox Orange";1;1;TRUE
+"F1_R2_S16_a";"F1_R2_S16";"F1";"Cox Orange";1;3;TRUE
+"F1_R2_S17_a";"F1_R2_S17";"F1";"Cox Orange";1;1;TRUE
+"F1_R2_S18_a";"F1_R2_S18";"F1";"Cox Orange";1;2;TRUE
+"F1_R2_S19_a";"F1_R2_S19";"F1";"Cox Orange";0;0;FALSE
+"F1_R2_S20_a";"F1_R2_S20";"F1";"Cox Orange";0;0;FALSE
+"F2_R1_S01_a";"F2_R1_S01";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S02_a";"F2_R1_S02";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S03_a";"F2_R1_S03";"F2";"Cox Orange";1;1;TRUE
+"F2_R1_S04_a";"F2_R1_S04";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S05_a";"F2_R1_S05";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S06_a";"F2_R1_S06";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S07_a";"F2_R1_S07";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S08_a";"F2_R1_S08";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S09_a";"F2_R1_S09";"F2";"Cox Orange";0;0;FALSE
+"F2_R1_S10_a";"F2_R1_S10";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S11_a";"F2_R2_S11";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S12_a";"F2_R2_S12";"F2";"Cox Orange";1;1;TRUE
+"F2_R2_S13_a";"F2_R2_S13";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S14_a";"F2_R2_S14";"F2";"Cox Orange";1;1;TRUE
+"F2_R2_S15_a";"F2_R2_S15";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S16_a";"F2_R2_S16";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S17_a";"F2_R2_S17";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S18_a";"F2_R2_S18";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S19_a";"F2_R2_S19";"F2";"Cox Orange";0;0;FALSE
+"F2_R2_S20_a";"F2_R2_S20";"F2";"Cox Orange";0;0;FALSE
+"F3_R1_S01_a";"F3_R1_S01";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S02_a";"F3_R1_S02";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S03_a";"F3_R1_S03";"F3";"Cox Orange";1;1;TRUE
+"F3_R1_S04_a";"F3_R1_S04";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S05_a";"F3_R1_S05";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S06_a";"F3_R1_S06";"F3";"Cox Orange";3;11;TRUE
+"F3_R1_S07_a";"F3_R1_S07";"F3";"Cox Orange";2;2;TRUE
+"F3_R1_S08_a";"F3_R1_S08";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S09_a";"F3_R1_S09";"F3";"Cox Orange";0;0;FALSE
+"F3_R1_S10_a";"F3_R1_S10";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S11_a";"F3_R2_S11";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S12_a";"F3_R2_S12";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S13_a";"F3_R2_S13";"F3";"Cox Orange";1;1;TRUE
+"F3_R2_S14_a";"F3_R2_S14";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S15_a";"F3_R2_S15";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S16_a";"F3_R2_S16";"F3";"Cox Orange";2;1;TRUE
+"F3_R2_S17_a";"F3_R2_S17";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S18_a";"F3_R2_S18";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S19_a";"F3_R2_S19";"F3";"Cox Orange";0;0;FALSE
+"F3_R2_S20_a";"F3_R2_S20";"F3";"Cox Orange";1;1;TRUE
+"F1_R1_S01_b";"F1_R1_S01";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R1_S02_b";"F1_R1_S02";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R1_S03_b";"F1_R1_S03";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R1_S04_b";"F1_R1_S04";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R1_S05_b";"F1_R1_S05";"F1";"Kasseler Renette";3;1;TRUE
+"F1_R1_S06_b";"F1_R1_S06";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R1_S07_b";"F1_R1_S07";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R1_S08_b";"F1_R1_S08";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R1_S09_b";"F1_R1_S09";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R1_S10_b";"F1_R1_S10";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S11_b";"F1_R2_S11";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S12_b";"F1_R2_S12";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S13_b";"F1_R2_S13";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S14_b";"F1_R2_S14";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S15_b";"F1_R2_S15";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S16_b";"F1_R2_S16";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S17_b";"F1_R2_S17";"F1";"Kasseler Renette";0;0;FALSE
+"F1_R2_S18_b";"F1_R2_S18";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R2_S19_b";"F1_R2_S19";"F1";"Kasseler Renette";1;1;TRUE
+"F1_R2_S20_b";"F1_R2_S20";"F1";"Kasseler Renette";0;0;FALSE
+"F2_R1_S01_b";"F2_R1_S01";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S02_b";"F2_R1_S02";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S03_b";"F2_R1_S03";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S04_b";"F2_R1_S04";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S05_b";"F2_R1_S05";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S06_b";"F2_R1_S06";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S07_b";"F2_R1_S07";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S08_b";"F2_R1_S08";"F2";"Kasseler Renette";3;2;TRUE
+"F2_R1_S09_b";"F2_R1_S09";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R1_S10_b";"F2_R1_S10";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S11_b";"F2_R2_S11";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S12_b";"F2_R2_S12";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S13_b";"F2_R2_S13";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S14_b";"F2_R2_S14";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S15_b";"F2_R2_S15";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S16_b";"F2_R2_S16";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S17_b";"F2_R2_S17";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S18_b";"F2_R2_S18";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S19_b";"F2_R2_S19";"F2";"Kasseler Renette";0;0;FALSE
+"F2_R2_S20_b";"F2_R2_S20";"F2";"Kasseler Renette";0;0;FALSE
+"F3_R1_S01_b";"F3_R1_S01";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S02_b";"F3_R1_S02";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S03_b";"F3_R1_S03";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S04_b";"F3_R1_S04";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S05_b";"F3_R1_S05";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S06_b";"F3_R1_S06";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S07_b";"F3_R1_S07";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S08_b";"F3_R1_S08";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S09_b";"F3_R1_S09";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R1_S10_b";"F3_R1_S10";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S11_b";"F3_R2_S11";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S12_b";"F3_R2_S12";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S13_b";"F3_R2_S13";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S14_b";"F3_R2_S14";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S15_b";"F3_R2_S15";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S16_b";"F3_R2_S16";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S17_b";"F3_R2_S17";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S18_b";"F3_R2_S18";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S19_b";"F3_R2_S19";"F3";"Kasseler Renette";0;0;FALSE
+"F3_R2_S20_b";"F3_R2_S20";"F3";"Kasseler Renette";0;0;FALSE
+"F1_R1_S01_c";"F1_R1_S01";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R1_S02_c";"F1_R1_S02";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S03_c";"F1_R1_S03";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S04_c";"F1_R1_S04";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S05_c";"F1_R1_S05";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S06_c";"F1_R1_S06";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S07_c";"F1_R1_S07";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S08_c";"F1_R1_S08";"F1";"Holsteiner Cox";1;3;TRUE
+"F1_R1_S09_c";"F1_R1_S09";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R1_S10_c";"F1_R1_S10";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S11_c";"F1_R2_S11";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S12_c";"F1_R2_S12";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R2_S13_c";"F1_R2_S13";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S14_c";"F1_R2_S14";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S15_c";"F1_R2_S15";"F1";"Holsteiner Cox";1;2;TRUE
+"F1_R2_S16_c";"F1_R2_S16";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S17_c";"F1_R2_S17";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S18_c";"F1_R2_S18";"F1";"Holsteiner Cox";1;1;TRUE
+"F1_R2_S19_c";"F1_R2_S19";"F1";"Holsteiner Cox";0;0;FALSE
+"F1_R2_S20_c";"F1_R2_S20";"F1";"Holsteiner Cox";3;4;TRUE
+"F2_R1_S01_c";"F2_R1_S01";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S02_c";"F2_R1_S02";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S03_c";"F2_R1_S03";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S04_c";"F2_R1_S04";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S05_c";"F2_R1_S05";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S06_c";"F2_R1_S06";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S07_c";"F2_R1_S07";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S08_c";"F2_R1_S08";"F2";"Holsteiner Cox";1;1;TRUE
+"F2_R1_S09_c";"F2_R1_S09";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R1_S10_c";"F2_R1_S10";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S11_c";"F2_R2_S11";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S12_c";"F2_R2_S12";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S13_c";"F2_R2_S13";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S14_c";"F2_R2_S14";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S15_c";"F2_R2_S15";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S16_c";"F2_R2_S16";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S17_c";"F2_R2_S17";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S18_c";"F2_R2_S18";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S19_c";"F2_R2_S19";"F2";"Holsteiner Cox";0;0;FALSE
+"F2_R2_S20_c";"F2_R2_S20";"F2";"Holsteiner Cox";1;1;TRUE
+"F3_R1_S01_c";"F3_R1_S01";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S02_c";"F3_R1_S02";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R1_S03_c";"F3_R1_S03";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S04_c";"F3_R1_S04";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S05_c";"F3_R1_S05";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S06_c";"F3_R1_S06";"F3";"Holsteiner Cox";2;3;TRUE
+"F3_R1_S07_c";"F3_R1_S07";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S08_c";"F3_R1_S08";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S09_c";"F3_R1_S09";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R1_S10_c";"F3_R1_S10";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S11_c";"F3_R2_S11";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S12_c";"F3_R2_S12";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S13_c";"F3_R2_S13";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S14_c";"F3_R2_S14";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S15_c";"F3_R2_S15";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S16_c";"F3_R2_S16";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S17_c";"F3_R2_S17";"F3";"Holsteiner Cox";1;1;TRUE
+"F3_R2_S18_c";"F3_R2_S18";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S19_c";"F3_R2_S19";"F3";"Holsteiner Cox";0;0;FALSE
+"F3_R2_S20_c";"F3_R2_S20";"F3";"Holsteiner Cox";0;0;FALSE
+"F1_R1_S01_d";"F1_R1_S01";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S02_d";"F1_R1_S02";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S03_d";"F1_R1_S03";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S04_d";"F1_R1_S04";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S05_d";"F1_R1_S05";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R1_S06_d";"F1_R1_S06";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S07_d";"F1_R1_S07";"F1";"Edelborsdorfer";1;3;TRUE
+"F1_R1_S08_d";"F1_R1_S08";"F1";"Edelborsdorfer";3;7;TRUE
+"F1_R1_S09_d";"F1_R1_S09";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S10_d";"F1_R1_S10";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S11_d";"F1_R2_S11";"F1";"Edelborsdorfer";1;2;TRUE
+"F1_R2_S12_d";"F1_R2_S12";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R2_S13_d";"F1_R2_S13";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S14_d";"F1_R2_S14";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S15_d";"F1_R2_S15";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S16_d";"F1_R2_S16";"F1";"Edelborsdorfer";1;1;TRUE
+"F1_R2_S17_d";"F1_R2_S17";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S18_d";"F1_R2_S18";"F1";"Edelborsdorfer";0;0;FALSE
+"F1_R2_S19_d";"F1_R2_S19";"F1";"Edelborsdorfer";3;7;TRUE
+"F1_R2_S20_d";"F1_R2_S20";"F1";"Edelborsdorfer";2;2;TRUE
+"F2_R1_S01_d";"F2_R1_S01";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S02_d";"F2_R1_S02";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S03_d";"F2_R1_S03";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S04_d";"F2_R1_S04";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S05_d";"F2_R1_S05";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S06_d";"F2_R1_S06";"F2";"Edelborsdorfer";1;1;TRUE
+"F2_R1_S07_d";"F2_R1_S07";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S08_d";"F2_R1_S08";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S09_d";"F2_R1_S09";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R1_S10_d";"F2_R1_S10";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S11_d";"F2_R2_S11";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S12_d";"F2_R2_S12";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S13_d";"F2_R2_S13";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S14_d";"F2_R2_S14";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S15_d";"F2_R2_S15";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S16_d";"F2_R2_S16";"F2";"Edelborsdorfer";3;2;TRUE
+"F2_R2_S17_d";"F2_R2_S17";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S18_d";"F2_R2_S18";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S19_d";"F2_R2_S19";"F2";"Edelborsdorfer";0;0;FALSE
+"F2_R2_S20_d";"F2_R2_S20";"F2";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S01_d";"F3_R1_S01";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S02_d";"F3_R1_S02";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S03_d";"F3_R1_S03";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S04_d";"F3_R1_S04";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S05_d";"F3_R1_S05";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S06_d";"F3_R1_S06";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S07_d";"F3_R1_S07";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S08_d";"F3_R1_S08";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S09_d";"F3_R1_S09";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R1_S10_d";"F3_R1_S10";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S11_d";"F3_R2_S11";"F3";"Edelborsdorfer";1;1;TRUE
+"F3_R2_S12_d";"F3_R2_S12";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S13_d";"F3_R2_S13";"F3";"Edelborsdorfer";1;1;TRUE
+"F3_R2_S14_d";"F3_R2_S14";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S15_d";"F3_R2_S15";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S16_d";"F3_R2_S16";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S17_d";"F3_R2_S17";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S18_d";"F3_R2_S18";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S19_d";"F3_R2_S19";"F3";"Edelborsdorfer";0;0;FALSE
+"F3_R2_S20_d";"F3_R2_S20";"F3";"Edelborsdorfer";0;0;FALSE
+"F1_R1_S01_e";"F1_R1_S01";"F1";"Elstar";1;1;TRUE
+"F1_R1_S02_e";"F1_R1_S02";"F1";"Elstar";1;1;TRUE
+"F1_R1_S03_e";"F1_R1_S03";"F1";"Elstar";3;4;TRUE
+"F1_R1_S04_e";"F1_R1_S04";"F1";"Elstar";1;1;TRUE
+"F1_R1_S05_e";"F1_R1_S05";"F1";"Elstar";0;0;FALSE
+"F1_R1_S06_e";"F1_R1_S06";"F1";"Elstar";0;0;FALSE
+"F1_R1_S07_e";"F1_R1_S07";"F1";"Elstar";1;2;TRUE
+"F1_R1_S08_e";"F1_R1_S08";"F1";"Elstar";3;4;TRUE
+"F1_R1_S09_e";"F1_R1_S09";"F1";"Elstar";2;1;TRUE
+"F1_R1_S10_e";"F1_R1_S10";"F1";"Elstar";1;1;TRUE
+"F1_R2_S11_e";"F1_R2_S11";"F1";"Elstar";0;0;FALSE
+"F1_R2_S12_e";"F1_R2_S12";"F1";"Elstar";0;0;FALSE
+"F1_R2_S13_e";"F1_R2_S13";"F1";"Elstar";0;0;FALSE
+"F1_R2_S14_e";"F1_R2_S14";"F1";"Elstar";1;1;TRUE
+"F1_R2_S15_e";"F1_R2_S15";"F1";"Elstar";1;1;TRUE
+"F1_R2_S16_e";"F1_R2_S16";"F1";"Elstar";1;2;TRUE
+"F1_R2_S17_e";"F1_R2_S17";"F1";"Elstar";3;1;TRUE
+"F1_R2_S18_e";"F1_R2_S18";"F1";"Elstar";0;0;FALSE
+"F1_R2_S19_e";"F1_R2_S19";"F1";"Elstar";3;4;TRUE
+"F1_R2_S20_e";"F1_R2_S20";"F1";"Elstar";2;2;TRUE
+"F2_R1_S01_e";"F2_R1_S01";"F2";"Elstar";0;0;FALSE
+"F2_R1_S02_e";"F2_R1_S02";"F2";"Elstar";1;1;TRUE
+"F2_R1_S03_e";"F2_R1_S03";"F2";"Elstar";0;0;FALSE
+"F2_R1_S04_e";"F2_R1_S04";"F2";"Elstar";0;0;FALSE
+"F2_R1_S05_e";"F2_R1_S05";"F2";"Elstar";0;0;FALSE
+"F2_R1_S06_e";"F2_R1_S06";"F2";"Elstar";0;0;FALSE
+"F2_R1_S07_e";"F2_R1_S07";"F2";"Elstar";0;0;FALSE
+"F2_R1_S08_e";"F2_R1_S08";"F2";"Elstar";3;2;TRUE
+"F2_R1_S09_e";"F2_R1_S09";"F2";"Elstar";0;0;FALSE
+"F2_R1_S10_e";"F2_R1_S10";"F2";"Elstar";0;0;FALSE
+"F2_R2_S11_e";"F2_R2_S11";"F2";"Elstar";0;0;FALSE
+"F2_R2_S12_e";"F2_R2_S12";"F2";"Elstar";0;0;FALSE
+"F2_R2_S13_e";"F2_R2_S13";"F2";"Elstar";0;0;FALSE
+"F2_R2_S14_e";"F2_R2_S14";"F2";"Elstar";0;0;FALSE
+"F2_R2_S15_e";"F2_R2_S15";"F2";"Elstar";0;0;FALSE
+"F2_R2_S16_e";"F2_R2_S16";"F2";"Elstar";0;0;FALSE
+"F2_R2_S17_e";"F2_R2_S17";"F2";"Elstar";0;0;FALSE
+"F2_R2_S18_e";"F2_R2_S18";"F2";"Elstar";0;0;FALSE
+"F2_R2_S19_e";"F2_R2_S19";"F2";"Elstar";0;0;FALSE
+"F2_R2_S20_e";"F2_R2_S20";"F2";"Elstar";0;0;FALSE
+"F3_R1_S01_e";"F3_R1_S01";"F3";"Elstar";0;0;FALSE
+"F3_R1_S02_e";"F3_R1_S02";"F3";"Elstar";0;0;FALSE
+"F3_R1_S03_e";"F3_R1_S03";"F3";"Elstar";1;1;TRUE
+"F3_R1_S04_e";"F3_R1_S04";"F3";"Elstar";0;0;FALSE
+"F3_R1_S05_e";"F3_R1_S05";"F3";"Elstar";0;0;FALSE
+"F3_R1_S06_e";"F3_R1_S06";"F3";"Elstar";0;0;FALSE
+"F3_R1_S07_e";"F3_R1_S07";"F3";"Elstar";0;0;FALSE
+"F3_R1_S08_e";"F3_R1_S08";"F3";"Elstar";1;1;TRUE
+"F3_R1_S09_e";"F3_R1_S09";"F3";"Elstar";1;1;TRUE
+"F3_R1_S10_e";"F3_R1_S10";"F3";"Elstar";0;0;FALSE
+"F3_R2_S11_e";"F3_R2_S11";"F3";"Elstar";0;0;FALSE
+"F3_R2_S12_e";"F3_R2_S12";"F3";"Elstar";0;0;FALSE
+"F3_R2_S13_e";"F3_R2_S13";"F3";"Elstar";0;0;FALSE
+"F3_R2_S14_e";"F3_R2_S14";"F3";"Elstar";0;0;FALSE
+"F3_R2_S15_e";"F3_R2_S15";"F3";"Elstar";3;1;TRUE
+"F3_R2_S16_e";"F3_R2_S16";"F3";"Elstar";1;1;TRUE
+"F3_R2_S17_e";"F3_R2_S17";"F3";"Elstar";0;0;FALSE
+"F3_R2_S18_e";"F3_R2_S18";"F3";"Elstar";0;0;FALSE
+"F3_R2_S19_e";"F3_R2_S19";"F3";"Elstar";0;0;FALSE
+"F3_R2_S20_e";"F3_R2_S20";"F3";"Elstar";0;0;FALSE

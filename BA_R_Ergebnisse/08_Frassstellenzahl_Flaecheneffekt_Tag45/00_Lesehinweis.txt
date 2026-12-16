@@ -1,0 +1,12 @@
+VERGLEICH FESTE GEGEN ZUFAELLIGE FLAECHE: FRASSSTELLENZAHL
+============================================================
+
+Die Modellfamilien wurden nicht erneut anhand verschiedener Daten gewaehlt:
+- alle Reiser: Negativ-Binomial,
+- nur angenommene Reiser: nullgestutztes/trunkiertes Poisson.
+
+Verglichen wird nur die Behandlung der Flaeche.
+Beim Modell nur angenommener Reiser bezeichnet component = 'cmean' den
+Mittelwert der nullgestutzten Verteilung; er kann daher nicht unter 1 liegen.
+Bei nur drei Flaechen kann die Flaechenvarianz instabil oder nahe null sein.
+Die Strauss-IDs wurden als flaechenuebergreifend eindeutig geprueft.
