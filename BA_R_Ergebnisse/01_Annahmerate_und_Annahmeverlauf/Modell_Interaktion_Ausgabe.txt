@@ -1,0 +1,83 @@
+INTERAKTION APFELSORTE × FLÄCHE
+===============================
+
+Generalized linear mixed model fit by maximum likelihood (Laplace Approximation) ['glmerMod']
+ Family: binomial  ( logit )
+Formula: angenommen ~ apfelsorte * flaeche_id + durchmesser_01cm + (1 |      strauss_id)
+   Data: endpunkt45
+Control: glmerControl(optimizer = "bobyqa")
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+    309.5     372.4    -137.7     275.5       283 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.8766 -0.5961 -0.3113 -0.0001  3.1765 
+
+Random effects:
+ Groups     Name        Variance Std.Dev.
+ strauss_id (Intercept) 0.2666   0.5163  
+Number of obs: 300, groups:  strauss_id, 60
+
+Fixed effects:
+                                         Estimate Std. Error z value Pr(>|z|)  
+(Intercept)                                0.3172     1.0472   0.303   0.7619  
+apfelsorteKasseler Renette                -0.2844     0.7130  -0.399   0.6900  
+apfelsorteHolsteiner Cox                   0.1472     0.8094   0.182   0.8557  
+apfelsorteEdelborsdorfer                   0.2312     0.7135   0.324   0.7459  
+apfelsorteElstar                           1.5778     0.7457   2.116   0.0344 *
+flaeche_idF2                              -1.4412     0.8109  -1.777   0.0755 .
+flaeche_idF3                              -0.4904     0.6961  -0.705   0.4811  
+durchmesser_01cm                          -0.2028     0.2530  -0.801   0.4230  
+apfelsorteKasseler Renette:flaeche_idF2   -0.6892     1.4248  -0.484   0.6286  
+apfelsorteHolsteiner Cox:flaeche_idF2     -0.2776     1.2047  -0.230   0.8177  
+apfelsorteEdelborsdorfer:flaeche_idF2     -0.5034     1.1991  -0.420   0.6746  
+apfelsorteElstar:flaeche_idF2             -1.8694     1.2155  -1.538   0.1241  
+apfelsorteKasseler Renette:flaeche_idF3  -17.0141  2204.2168  -0.008   0.9938  
+apfelsorteHolsteiner Cox:flaeche_idF3      0.2097     0.9623   0.218   0.8275  
+apfelsorteEdelborsdorfer:flaeche_idF3     -1.4612     1.1283  -1.295   0.1953  
+apfelsorteElstar:flaeche_idF3             -1.5489     0.9906  -1.564   0.1179  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+optimizer (bobyqa) convergence code: 0 (OK)
+unable to evaluate scaled gradient
+Model failed to converge: degenerate  Hessian with 1 negative eigenvalues
+  See ?lme4::convergence and ?lme4::troubleshooting.
+
+
+Vergleich mit dem Modell ohne Interaktion:
+Data: endpunkt45
+Models:
+modell_glmm: angenommen ~ apfelsorte + flaeche_id + durchmesser_01cm + (1 | strauss_id)
+modell_interaktion: angenommen ~ apfelsorte * flaeche_id + durchmesser_01cm + (1 | strauss_id)
+                   npar    AIC    BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)
+modell_glmm           9 303.96 337.29 -142.98    285.96                     
+modell_interaktion   17 309.48 372.45 -137.74    275.48 10.472  8     0.2334
+
+Adjustierte Annahmewahrscheinlichkeiten:
+flaeche_id = F1:
+ apfelsorte         prob       SE  df asymp.LCL asymp.UCL
+ Cox Orange       0.3502 1.21e-01 Inf   0.16027     0.604
+ Kasseler Renette 0.2886 1.04e-01 Inf   0.13032     0.523
+ Holsteiner Cox   0.3844 1.28e-01 Inf   0.17786     0.643
+ Edelborsdorfer   0.4045 1.15e-01 Inf   0.20988     0.635
+ Elstar           0.7231 1.03e-01 Inf   0.48763     0.877
+
+flaeche_id = F2:
+ apfelsorte         prob       SE  df asymp.LCL asymp.UCL
+ Cox Orange       0.1131 7.19e-02 Inf   0.03036     0.342
+ Kasseler Renette 0.0460 4.73e-02 Inf   0.00578     0.285
+ Holsteiner Cox   0.1007 7.18e-02 Inf   0.02311     0.346
+ Edelborsdorfer   0.0886 6.31e-02 Inf   0.02055     0.310
+ Elstar           0.0870 6.23e-02 Inf   0.02008     0.307
+
+flaeche_id = F3:
+ apfelsorte         prob       SE  df asymp.LCL asymp.UCL
+ Cox Orange       0.2482 1.07e-01 Inf   0.09699     0.504
+ Kasseler Renette 0.0000 2.24e-05 Inf   0.00000     1.000
+ Holsteiner Cox   0.3205 1.17e-01 Inf   0.14088     0.576
+ Edelborsdorfer   0.0880 6.28e-02 Inf   0.02036     0.309
+ Elstar           0.2536 1.04e-01 Inf   0.10411     0.498
+
+Confidence level used: 0.95 
+Intervals are back-transformed from the logit scale 

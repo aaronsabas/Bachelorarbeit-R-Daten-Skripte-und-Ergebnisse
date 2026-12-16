@@ -1,0 +1,126 @@
+ZEIT BIS ZUR ERSTEN BEOBACHTETEN ANNAHME
+========================================
+
+Stratifiziertes Cox-Modell für den Sorteneffekt:
+Call:
+coxph(formula = Surv(zeit, ereignis) ~ apfelsorte + durchmesser_01cm + 
+    strata(strauss_id), data = erstfrass, ties = "efron")
+
+  n= 300, number of events= 81 
+
+                              coef exp(coef) se(coef)      z Pr(>|z|)  
+apfelsorteKasseler Renette -0.8155    0.4424   0.4828 -1.689   0.0912 .
+apfelsorteHolsteiner Cox    0.3347    1.3976   0.5239  0.639   0.5228  
+apfelsorteEdelborsdorfer   -0.3416    0.7106   0.4351 -0.785   0.4324  
+apfelsorteElstar            0.5483    1.7304   0.4352  1.260   0.2077  
+durchmesser_01cm           -0.1860    0.8302   0.2201 -0.845   0.3981  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+                           exp(coef) exp(-coef) lower .95 upper .95
+apfelsorteKasseler Renette    0.4424     2.2604    0.1717     1.140
+apfelsorteHolsteiner Cox      1.3976     0.7155    0.5006     3.902
+apfelsorteEdelborsdorfer      0.7106     1.4072    0.3029     1.667
+apfelsorteElstar              1.7304     0.5779    0.7374     4.061
+durchmesser_01cm              0.8302     1.2045    0.5393     1.278
+
+Concordance= 0.656  (se = 0.045 )
+Likelihood ratio test= 14.36  on 5 df,   p=0.01
+Wald test            = 12.51  on 5 df,   p=0.03
+Score (logrank) test = 13.49  on 5 df,   p=0.02
+
+
+Globaler Test des Sorteneffekts:
+Analysis of Deviance Table
+ Cox model: response is  Surv(zeit, ereignis)
+ Model 1: ~ durchmesser_01cm + strata(strauss_id)
+ Model 2: ~ apfelsorte + durchmesser_01cm + strata(strauss_id)
+   loglik  Chisq Df Pr(>|Chi|)   
+1 -113.47                        
+2 -106.36 14.225  4   0.006612 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Test der Proportional-Hazards-Annahme:
+                 chisq df    p
+apfelsorte        6.13  4 0.19
+durchmesser_01cm  2.05  1 0.15
+GLOBAL            6.13  5 0.29
+
+Alle zehn Sortenvergleiche im stratifizierten Cox-Modell:
+                          contrast hazard_ratio   ci_unten   ci_oben log_hazard_ratio SE_log_hazard_ratio    z.ratio    p.value
+     Cox Orange / Kasseler Renette    2.2603757 0.60564385 8.4361432        0.8155310           0.4828091  1.6891378 0.44064443
+       Cox Orange / Holsteiner Cox    0.7155278 0.17140521 2.9869569       -0.3347349           0.5238666 -0.6389697 0.96869611
+       Cox Orange / Edelborsdorfer    1.4072344 0.42945235 4.6112418        0.3416264           0.4351059  0.7851567 0.93500282
+               Cox Orange / Elstar    0.5779085 0.17631730 1.8941884       -0.5483398           0.4352010 -1.2599690 0.71582606
+ Kasseler Renette / Holsteiner Cox    0.3165526 0.08846786 1.1326773       -1.1502659           0.4673591 -2.4612039 0.09959224
+ Kasseler Renette / Edelborsdorfer    0.6225666 0.17888696 2.1666709       -0.4739047           0.4571846 -1.0365718 0.83841770
+         Kasseler Renette / Elstar    0.2556692 0.07876727 0.8298718       -1.3638708           0.4316291 -3.1598212 0.01367910
+   Holsteiner Cox / Edelborsdorfer    1.9667083 0.63607989 6.0809053        0.6763612           0.4138144  1.6344555 0.47519966
+           Holsteiner Cox / Elstar    0.8076674 0.31253946 2.0871817       -0.2136049           0.3480565 -0.6137076 0.97297584
+           Edelborsdorfer / Elstar    0.4106696 0.14763254 1.1423603       -0.8899662           0.3750540 -2.3729012 0.12273697
+
+Ergänzendes Cox-Modell mit Flächeneffekt:
+Call:
+coxph(formula = Surv(zeit, ereignis) ~ apfelsorte + flaeche_id + 
+    durchmesser_01cm, data = erstfrass, ties = "efron", robust = TRUE, 
+    cluster = strauss_id)
+
+  n= 300, number of events= 81 
+
+                               coef exp(coef) se(coef) robust se      z Pr(>|z|)    
+apfelsorteKasseler Renette -0.88505   0.41269  0.46013   0.40539 -2.183 0.029021 *  
+apfelsorteHolsteiner Cox    0.24422   1.27663  0.46091   0.44383  0.550 0.582142    
+apfelsorteEdelborsdorfer   -0.29422   0.74511  0.41495   0.43093 -0.683 0.494763    
+apfelsorteElstar            0.47571   1.60916  0.39338   0.37953  1.253 0.210050    
+flaeche_idF2               -1.73948   0.17561  0.35410   0.38762 -4.488  7.2e-06 ***
+flaeche_idF3               -1.03808   0.35413  0.26132   0.27060 -3.836 0.000125 ***
+durchmesser_01cm           -0.09285   0.91133  0.17370   0.16583 -0.560 0.575532    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+                           exp(coef) exp(-coef) lower .95 upper .95
+apfelsorteKasseler Renette    0.4127     2.4231   0.18645    0.9135
+apfelsorteHolsteiner Cox      1.2766     0.7833   0.53490    3.0469
+apfelsorteEdelborsdorfer      0.7451     1.3421   0.32019    1.7339
+apfelsorteElstar              1.6092     0.6214   0.76479    3.3858
+flaeche_idF2                  0.1756     5.6944   0.08215    0.3754
+flaeche_idF3                  0.3541     2.8238   0.20837    0.6019
+durchmesser_01cm              0.9113     1.0973   0.65845    1.2613
+
+Concordance= 0.72  (se = 0.027 )
+Likelihood ratio test= 49.41  on 7 df,   p=2e-08
+Wald test            = 46.01  on 7 df,   p=9e-08
+Score (logrank) test = 50.23  on 7 df,   p=1e-08,   Robust = 25.06  p=7e-04
+
+  (Note: the likelihood ratio and score tests assume independence of
+     observations within a cluster, the Wald and robust score tests do not).
+
+Test der Proportional-Hazards-Annahme im ergänzenden Cox-Modell:
+                  chisq df     p
+apfelsorte        6.347  4 0.175
+flaeche_id        6.173  2 0.046
+durchmesser_01cm  0.813  1 0.367
+GLOBAL           12.415  7 0.088
+Hinweis: Der Standardtest von cox.zph ist nicht clusterrobust korrigiert.
+
+Alle zehn Sortenvergleiche im ergänzenden Cox-Modell:
+                          contrast hazard_ratio  ci_unten   ci_oben log_hazard_ratio SE_log_hazard_ratio    z.ratio     p.value
+     Cox Orange / Kasseler Renette    2.4231138 0.8019051 7.3219140        0.8850534           0.4053922  2.1832030 0.185984363
+       Cox Orange / Holsteiner Cox    0.7833137 0.2334248 2.6285999       -0.2442220           0.4438319 -0.5502579 0.981937974
+       Cox Orange / Edelborsdorfer    1.3420798 0.4142576 4.3479663        0.2942205           0.4309329  0.6827525 0.960246240
+               Cox Orange / Elstar    0.6214413 0.2206922 1.7499001       -0.4757139           0.3795301 -1.2534285 0.719785791
+ Kasseler Renette / Holsteiner Cox    0.3232674 0.1059666 0.9861765       -1.1292754           0.4088885 -2.7618177 0.045505539
+ Kasseler Renette / Edelborsdorfer    0.5538658 0.1687605 1.8177672       -0.5908329           0.4356819 -1.3561108 0.655865066
+         Kasseler Renette / Elstar    0.2564639 0.0899094 0.7315558       -1.3607673           0.3842640 -3.5412300 0.003653142
+   Holsteiner Cox / Edelborsdorfer    1.7133363 0.6760373 4.3422479        0.5384425           0.3409188  1.5793864 0.510661707
+           Holsteiner Cox / Elstar    0.7933492 0.3391615 1.8557617       -0.2314918           0.3115313 -0.7430773 0.946336407
+           Edelborsdorfer / Elstar    0.4630435 0.1851675 1.1579206       -0.7699344           0.3360103 -2.2914013 0.147556761
+
+Hinweise zu den Paarvergleichen:
+Die Hazard Ratio vergleicht die erstgenannte mit der zweiten Sorte.
+Werte über 1 bedeuten eine höhere Hazard der ersten nachgewiesenen
+Annahme bei der erstgenannten Sorte, solange noch keine Annahme vorliegt.
+Die p-Werte und 95%-Konfidenzintervalle sind jeweils für alle zehn
+Sortenvergleiche eines Modells nach Tukey angepasst.
+Beim ergänzenden Modell beruhen die Vergleiche auf der robusten Varianz.
