@@ -1,1 +1,1 @@
-# Bachelorarbeit-R-Daten-Skripte-und-Ergebnisse
+# Bachelorarbeit-R-Skripte-und-Ergebnisse
